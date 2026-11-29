@@ -1,3 +1,9 @@
+# In-app seal identity — PO release approved (2026-11-29)
+
+- DEC-UX-049 recorded from PO “Duyệt”; exact tested candidate 143cc87e0a5baafcf0a7f387c9db6cd3af5ca201 / CI 46262040678 SUCCESS; handoff-only delta 583484fbd97ba549c6b690c0ec83970a2bc0d3fd. Main 6a0eded4820f93b955a3c7748f97285a580570f1. Release-only workflow annotation enables existing main push trigger; live navigation smoke already includes the seal checks. No runtime or test changes after tested SHA. Single fast-forward, no extra dispatch. Verify actual publish SHA, existing browser regression and seal assertions live. Prior verified public SHA 858281a436fe8553db48249b62bcc1ba6a287bdf. Physical device visual test NOT TESTED. No new scope.
+
+---
+
 # In-app seal identity — QA COMPLETE, release approval pending (2026-11-29)
 
 - Exact tested candidate **143cc87e0a5baafcf0a7f387c9db6cd3af5ca201**, CI 46262040678 SUCCESS, job 141343684933. Logs verify ten PASS shared UI seal checks (six non-Reader routes and contextual Reader header on Chromium/WebKit at 320,390,834,1194,1440px). Brand asset dimensions/manifest, existing navigation, Atlas/portrait, all-episode visual, mobile/tablet and motion regression green. Main unchanged 6a0eded4820f93b955a3c7748f97285a580570f1; candidate one commit ahead, five expected files only; no asset/content/workflow changes. Last verified public release SHA 858281a436fe8553db48249b62bcc1ba6a287bdf inherited from previous successful run 45948944713 attempt 3, not freshly checked. New in-app logo live and physical device visual acceptance NOT TESTED. No deploy yet. Next obtain explicit PO approval, release exact app once through existing workflow, verify public SHA and same header assertions live. No B05.
