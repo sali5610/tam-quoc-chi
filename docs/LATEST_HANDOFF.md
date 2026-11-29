@@ -1,3 +1,9 @@
+# In-app seal identity — main integrated, release in_progress (2026-11-29)
+
+- DEC-UX-049 recorded. Main fast-forwarded from 6a0eded4820f93b955a3c7748f97285a580570f1 to **535e1eb00cec404ae5208ea0ce43a5b9e3368b7a**; exact tested application 143cc87e0a5baafcf0a7f387c9db6cd3af5ca201 / CI 46262040678 SUCCESS. Compared delta: two docs plus one release workflow comment only, no runtime/test changes. Single main push triggered [Publish 46264628652](https://github.com/sali5610/tam-quoc-chi/actions/runs/46264628652), in_progress; no additional dispatch. Docs-only handoff commit does not trigger publishing. Prior verified public SHA 858281a436fe8553db48249b62bcc1ba6a287bdf, not independently refreshed. New release DEPLOYED and live QA not yet established. Next verify exact run, public SHA, eight identity assets, retired preview 404 and ten live responsive seal checks plus existing regression. Physical iPhone visual test NOT TESTED. Do not redeploy unnecessarily. No B05.
+
+---
+
 # In-app seal identity — PO release approved (2026-11-29)
 
 - DEC-UX-049 recorded from PO “Duyệt”; exact tested candidate 143cc87e0a5baafcf0a7f387c9db6cd3af5ca201 / CI 46262040678 SUCCESS; handoff-only delta 583484fbd97ba549c6b690c0ec83970a2bc0d3fd. Main 6a0eded4820f93b955a3c7748f97285a580570f1. Release-only workflow annotation enables existing main push trigger; live navigation smoke already includes the seal checks. No runtime or test changes after tested SHA. Single fast-forward, no extra dispatch. Verify actual publish SHA, existing browser regression and seal assertions live. Prior verified public SHA 858281a436fe8553db48249b62bcc1ba6a287bdf. Physical device visual test NOT TESTED. No new scope.
