@@ -21,7 +21,7 @@ Tào Tháo sai Hạ Hầu Đôn cứu Lưu Bị nhưng không thành công. Lưu
 
 ## Trước khi đối đầu với Viên Thiệu
 
-Tuân Úc từng khuyên giữ Duyện Châu trước khi đánh Từ Châu, sau đó khuyên đón thiên tử. Lúc này vấn đề miền bắc ngày càng quan trọng: Viên Thiệu vẫn còn một thế lực lớn, và Tào không thể chỉ nhìn một mặt trận.
+Tào Tháo vừa trải qua những biến cố ở phía nam. Phía đông có Lữ Bố, phía bắc có Viên Thiệu. Nếu phải đối đầu với cả hai, nên giải quyết ai trước? Tuân Úc, người từng khuyên giữ Duyện Châu rồi đón thiên tử, lại xuất hiện đúng lúc phải lựa chọn thứ tự ưu tiên.
 
 Tuân Úc truyện ghi ông phân tích bốn mặt mà ông cho là Tào có lợi thế hơn Viên Thiệu: độ lượng, mưu lược, quân sự và đức. Ông đề nghị giải quyết Lữ Bố trước. Những lời này là đánh giá chính trị của mưu sĩ trong nguồn, không phải bảng điểm khách quan hay lời tiên tri bảo đảm Tào thắng Quan Độ.
 
@@ -51,7 +51,11 @@ Cửu châu xuân thu được Bùi chú dẫn kể Hầu Thành tìm lại ng�
 
 Hầu Thành, Tống Hiến và Ngụy Tục bắt Trần Cung rồi hàng Tào. Lữ Bố xuống Bạch Môn Lâu đầu hàng. Lầu là địa danh trong nguồn; vị trí khảo cổ cụ thể chưa xác định. Tại cuộc gặp sau đầu hàng, Lưu Bị nhắc Tào về chuyện Đinh Nguyên và Đổng Trác.
 
-Hai cái tên đó đã xuất hiện từ đầu câu chuyện: Lữ Bố từng giết Đinh Nguyên rồi theo Đổng Trác ở tập 3, sau lại giết Đổng Trác ở tập 6. Khi Lữ tìm đường sống thêm một lần nữa, những sự kiện cũ trở thành một tiền lệ chính trị ngay trong lời bàn của Lưu Bị.
+Đinh Nguyên. Đổng Trác. Hai cái tên từ những tập đầu, tưởng đã nằm lại trong quá khứ.
+
+Ở tập 3, Lữ Bố giết Đinh Nguyên rồi theo Đổng Trác. Ở tập 6, ông lại giết Đổng Trác. Những lần đổi chủ từng mở ra cho ông một cơ hội sống khác. Giờ đây, khi ông cần thêm một cơ hội, chính Lưu Bị đem hai tiền lệ ấy nhắc lại trước Tào Tháo.
+
+Lần này, quá khứ không còn là thứ Lữ Bố có thể bỏ lại sau lưng.
 
 Lữ Bố, Trần Cung và Cao Thuận bị xử tử. Chính văn Trần Cung truyện ghi lời ông về mẹ già, đặt việc chăm sóc bà vào tay Tào. Tào nuôi mẹ và gả con gái của Cung. Không pha trộn lời đối đáp của Điển lược vào lời chính văn, cũng không bịa một cuộc đoàn tụ giữa hai người từng cùng phe.
 
@@ -59,7 +63,7 @@ Lữ Bố, Trần Cung và Cao Thuận bị xử tử. Chính văn Trần Cung t
 
 [Chính sử] EVD-B04-161 — 《三國志》[卷32](https://zh.wikisource.org/wiki/三國志/卷32).
 
-Trương Liêu, một tướng thuộc phe Lữ, dẫn quân hàng Tào và được bổ trung lang tướng, phong Quan nội hầu. Trương Phi sau khi theo Lưu phá Lữ cũng được Tào bổ trung lang tướng. Tang Bá và những lực lượng ven biển Thanh–Từ được Tào dung nạp. Người đứng đầu cũ chết, nhưng thuộc hạ không biến mất cùng ông; họ trở thành một phần của trật tự mới.
+Trương Liêu, một tướng thuộc phe Lữ, dẫn quân hàng Tào và được bổ trung lang tướng, phong Quan nội hầu. Trương Phi sau khi theo Lưu phá Lữ cũng được Tào bổ trung lang tướng. Tang Bá và những lực lượng ven biển Thanh–Từ được Tào dung nạp. Cơ nghiệp của Lữ Bố kết thúc, nhưng những con người từng dựng nên nó vẫn còn. Hãy nhớ Trương Liêu và Tang Bá: từ đây, họ sẽ xuất hiện trong một mạng lưới quyền lực khác.
 
 > [Bùi chú] Thục ký được dẫn trong Quan Vũ truyện kể Quan Vũ xin cưới người vợ của Tần Nghi Lộc trong chiến dịch Hạ Bì, nhưng Tào giữ người phụ nữ ấy. Không xác định ý muốn của bà hay suy từ chuyện này ra nguyên nhân Quan Vũ sẽ rời Tào ở giai đoạn sau.
 
