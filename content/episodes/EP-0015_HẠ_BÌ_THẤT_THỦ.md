@@ -41,7 +41,7 @@ Quân Tào mệt mỏi, Tào có ý định lui. Tuân Du, một mưu sĩ dướ
 
 Trong thành, Lữ Bố còn phải đối mặt với vấn đề thuộc hạ. Anh hùng ký kể người vợ của Lữ can ông theo kế xuất quân và ghi việc ông giao quân Cao Thuận cho Ngụy Tục, người có quan hệ thân thuộc, dù vẫn dùng Cao Thuận khi giao chiến. Không biết chính xác quan hệ họ hàng của Ngụy Tục từ cách gọi trong đoạn ấy.
 
-Cửu châu xuân thu được Bùi chú dẫn kể Hầu Thành tìm lại ngựa bị mất, làm rượu thịt, nhưng bị Lữ nghi ngờ vì có lệnh cấm rượu. Những câu chuyện ấy không chứng minh rằng mỗi tướng hàng Tào chỉ vì một lý do duy nhất. Chúng cho thấy nguồn chú dẫn lưu lại các mâu thuẫn trong bộ máy phe Lữ.
+Cửu châu xuân thu được Bùi chú dẫn kể Hầu Thành tìm lại ngựa bị mất, làm rượu thịt, nhưng bị Lữ nghi ngờ vì có lệnh cấm rượu. Một người từng cứu chủ khỏi cuộc phản loạn lại bị chuyển quân cho người khác. Một người tìm lại được ngựa lại bị chủ nghi ngờ. Những chuyện trong Bùi chú cho thấy các vết rạn trong phe Lữ, dù không đủ để quy mọi cuộc đầu hàng về một nguyên nhân duy nhất.
 
 > [Tiểu thuyết] Hồi 19 đưa Điêu Thuyền vào lời can của người vợ và kể Hầu Thành trộm Xích Thố, Tống Hiến, Ngụy Tục trói Lữ Bố khi ngủ. Chính văn không xác nhận người vợ là Điêu Thuyền, cũng không kể Lữ bị bắt khi ngủ. Hác Manh xuất hiện trong hồi này dù Anh hùng ký đặt cái chết của ông ở biến cố năm 196.
 
@@ -49,15 +49,15 @@ Cửu châu xuân thu được Bùi chú dẫn kể Hầu Thành tìm lại ng�
 
 ## Câu chuyện hai người chủ cũ trở lại
 
-Hầu Thành, Tống Hiến và Ngụy Tục bắt Trần Cung rồi hàng Tào. Lữ Bố xuống Bạch Môn Lâu đầu hàng. Lầu là địa danh trong nguồn; vị trí khảo cổ cụ thể chưa xác định. Tại cuộc gặp sau đầu hàng, Lưu Bị nhắc Tào về chuyện Đinh Nguyên và Đổng Trác.
+Hầu Thành, Tống Hiến và Ngụy Tục bắt Trần Cung rồi hàng Tào. Lữ Bố xuống Bạch Môn Lâu đầu hàng. Lầu là địa danh trong nguồn; vị trí khảo cổ cụ thể chưa xác định. Tại cuộc gặp sau đầu hàng, chính Lưu Bị nhắc Tào Tháo về hai người chủ cũ của Lữ Bố.
 
-Đinh Nguyên. Đổng Trác. Hai cái tên từ những tập đầu, tưởng đã nằm lại trong quá khứ.
+Đinh Nguyên. Đổng Trác.
 
 Ở tập 3, Lữ Bố giết Đinh Nguyên rồi theo Đổng Trác. Ở tập 6, ông lại giết Đổng Trác. Những lần đổi chủ từng mở ra cho ông một cơ hội sống khác. Giờ đây, khi ông cần thêm một cơ hội, chính Lưu Bị đem hai tiền lệ ấy nhắc lại trước Tào Tháo.
 
 Lần này, quá khứ không còn là thứ Lữ Bố có thể bỏ lại sau lưng.
 
-Lữ Bố, Trần Cung và Cao Thuận bị xử tử. Chính văn Trần Cung truyện ghi lời ông về mẹ già, đặt việc chăm sóc bà vào tay Tào. Tào nuôi mẹ và gả con gái của Cung. Không pha trộn lời đối đáp của Điển lược vào lời chính văn, cũng không bịa một cuộc đoàn tụ giữa hai người từng cùng phe.
+Lữ Bố, Trần Cung và Cao Thuận bị xử tử. Còn Trần Cung, người từng cùng phe Tào rồi đón Lữ Bố vào Duyện Châu, có một việc cuối cùng liên quan đến gia đình. Chính văn ghi lời ông về mẹ già, đặt việc chăm sóc bà vào tay Tào. Tào nuôi mẹ và gả con gái của Cung. Không pha trộn lời đối đáp của Điển lược vào lời chính văn, cũng không bịa một cuộc đoàn tụ giữa hai người từng cùng phe.
 
 **Lữ Bố không còn một cuộc đổi chủ nào nữa.** Tiên chủ truyện ghi Lưu Bị lại có được vợ con sau chiến dịch. Với nhà Lưu, thắng lợi ấy không chỉ là chuyện ai nắm Hạ Bì.
 
