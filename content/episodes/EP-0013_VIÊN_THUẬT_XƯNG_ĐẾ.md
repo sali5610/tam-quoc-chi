@@ -11,7 +11,7 @@ Cuối năm 195, khi thiên tử còn đang chạy loạn, Viên Thuật đã b�
 
 Diêm Tượng đang nhắc chủ mình về một ranh giới: mạnh đến đâu vẫn có thể là bề tôi. Vượt qua ranh giới ấy, Viên Thuật không chỉ cần quân đội mà còn cần người chịu công nhận mình là vua. Lời can từ năm 195 ấy sẽ được thử bằng chính những lựa chọn của thuộc hạ hai năm sau.
 
-Hai năm sau, Viên Thuật dùng lời sấm của Trương Quýnh ở Hà Nội làm căn cứ cho việc xưng đế, theo chính văn Viên Thuật truyện. Hậu Hán thư ghi mốc mùa xuân năm 197. Ông thiết lập các chức công khanh, đổi cách tổ chức ở Hoài Nam và thực hiện nghi lễ dành cho thiên tử.
+Viên Thuật không nghe. Hai năm sau, ông dùng lời sấm của Trương Quýnh ở Hà Nội làm căn cứ cho việc xưng đế, theo chính văn Viên Thuật truyện. Hậu Hán thư ghi mốc mùa xuân năm 197. Ông thiết lập các chức công khanh, đổi cách tổ chức ở Hoài Nam và thực hiện nghi lễ dành cho thiên tử.
 
 **Viên Thuật tự lập một triều đình trong khi triều đình nhà Hán vẫn tồn tại.**
 
@@ -53,7 +53,7 @@ Lữ không nhận được chức Từ Châu mục như mong muốn. Hai cha co
 
 Viên Thuật tức giận và cho quân đánh Lữ Bố. Trương Huân là một tướng bên Thuật trong cuộc đối đầu này. Lực lượng của Hàn Xiêm và Dương Phụng, hai người từng tham gia hộ tống thiên tử, cũng có mặt trong liên minh.
 
-Trần Khuê đề xuất tách họ khỏi Thuật. Hàn Xiêm và Dương Phụng đổi phe; Trương Huân thất bại. Nhìn lại tập 9–10, hai người từng có vai trò trong việc đưa vua về phía đông nay lại xuất hiện trong cuộc tranh chấp Từ Châu. Không thể gắn cho họ một phe cố định từ đầu đến cuối.
+Lữ Bố lại có Trần Khuê bên cạnh. Lần trước, ông này giúp Lữ cắt hôn ước với Thuật. Lần này, ông đề xuất tách hai lực lượng hộ tống cũ khỏi chính liên minh của Thuật. Hàn Xiêm và Dương Phụng đổi phe; Trương Huân thất bại. Nhìn lại tập 9–10, hai người từng có vai trò trong việc đưa vua về phía đông nay lại xuất hiện trong cuộc tranh chấp Từ Châu. Không thể gắn cho họ một phe cố định từ đầu đến cuối.
 
 **Hàn Xiêm và Dương Phụng đổi phe, khiến liên minh đánh Lữ Bố tan vỡ.**
 
@@ -61,7 +61,9 @@ Trần Khuê đề xuất tách họ khỏi Thuật. Hàn Xiêm và Dương Ph�
 
 ## Có đế hiệu, nhưng còn nuôi được bộ máy không?
 
-Hậu Hán thư ghi năm ấy Giang Hoài đói kém, Viên Thuật giết Trần vương Lưu Sủng. Tháng chín, Vũ Đế kỷ kể Thuật xâm phạm Trần, Tào Tháo đem quân đánh, Thuật chạy qua Hoài Hà. Một số tướng của Thuật bị xử tử. Nhìn lại đầu tập: Viên Thuật có thêm đế hiệu, nhưng đến đây đã mất sự hậu thuẫn của Tôn Sách, mất hôn ước với Lữ Bố, lại chịu thất bại quân sự giữa nạn đói. [Châm biếm của biên tập] Thăng chức cho chính mình thì dễ, giữ cho người khác chịu làm việc dưới chức ấy mới khó.
+Hậu Hán thư ghi năm ấy Giang Hoài đói kém, Viên Thuật giết Trần vương Lưu Sủng. Tháng chín, Vũ Đế kỷ kể Thuật xâm phạm Trần, Tào Tháo đem quân đánh, Thuật chạy qua Hoài Hà. Một số tướng của Thuật bị xử tử. Đầu năm, Thuật lập thêm một triều đình. Đến tháng chín, người từng được ông cấp quân đã tuyệt giao, nhà thông gia hụt đã đánh bại liên minh của ông, còn bản thân ông phải chạy qua Hoài Hà.
+
+[Châm biếm của biên tập] Thăng chức cho chính mình thì dễ, giữ cho người khác chịu làm việc dưới chức ấy mới khó.
 
 > [Đối chiếu] Hồi 17 Diễn nghĩa kể Tào Tháo mượn đầu viên quản lương tên Vương Hậu để trấn an quân. Bùi chú Vũ Đế kỷ dẫn Tào Man truyện có tích tương tự về một viên quản lương không tên. Không xác định chắc tích chú dẫn diễn ra trong chiến dịch năm 197, cũng không lấy tên trong tiểu thuyết điền vào nguồn lịch sử.
 
