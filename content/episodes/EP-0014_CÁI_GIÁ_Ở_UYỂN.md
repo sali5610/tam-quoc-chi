@@ -17,7 +17,11 @@ Trương Tú không phải người bắt đầu từ tay trắng. Ông thừa h
 
 ## Hàng rồi, lại phản
 
-Tháng giêng năm 197, Tào đến Uyển, Trương Tú hàng. Vũ Đế kỷ ghi tiếp việc Tú hối và phản. Trương Tú truyện cho thêm bối cảnh: Tào nạp người vợ của Trương Tế, khiến Tú bất bình; Tào định giết Tú, kế bị lộ, Tú phản kích.
+Tháng giêng năm 197, Tào đến Uyển. Trương Tú đầu hàng. Tưởng như một đối thủ ở phía nam đã được giải quyết.
+
+Nhưng có một người phụ nữ trong gia đình Trương Tú mà Tào Tháo nạp: vợ của Trương Tế, người chú vừa chết và để lại đạo quân ấy. Trương Tú truyện ghi Tú bất bình vì việc này. Câu chuyện không dừng ở chuyện gia đình: Tào định giết Tú, kế bị lộ.
+
+Vũ Đế kỷ ghi sự đầu hàng rồi phản lại; Trương Tú truyện cho thấy vì sao quan hệ giữa hai người đã rạn đến mức ấy. Một đạo quân vừa chịu hàng lại trở thành đối thủ.
 
 Người phụ nữ này là vợ Trương Tế, tức vợ của người chú đã chết, không phải vợ Trương Tú. Sử không cho tên riêng của bà, cũng không ghi lời bà nói, ý muốn hay việc bà tham gia âm mưu. Việc của những người có quyền lực dẫn đến hậu quả cho cả người không có tiếng nói trong đoạn sử.
 
@@ -35,9 +39,9 @@ Trong cuộc thất bại, Tào bị thương. Con trai Tào Ngang và cháu Tà
 
 Ở Bộc Dương, chúng ta đã gặp Điển Vi, người từng chiến đấu giúp Tào và được dùng làm hộ vệ. Tiểu truyện Điển Vi ghi ông tử trận trong biến cố ở Uyển khi bảo vệ chủ. Tào sau đó tìm thi thể và thương tiếc ông.
 
-Không cần màn trộm kích của tiểu thuyết để biến cái chết ấy thành một mất mát lớn. Một người có nhiệm vụ bảo vệ chủ tướng đã chết trong biến cố mà người đứng đầu không kiểm soát được.
+Điển Vi từng giúp Tào vượt qua hiểm cảnh ở Bộc Dương. Lần này, người được bảo vệ sống sót, còn người bảo vệ không trở về. Cái giá của Uyển không thể chỉ tính bằng địa bàn mất hay lấy lại được.
 
-Và đối với gia đình Tào, hậu quả còn kéo dài sau khi trận đánh kết thúc. Ngụy lược trong Bùi chú kể Đinh phu nhân, người nuôi Tào Ngang sau khi mẹ ruột ông chết, trách Tào vì cái chết của Ngang. Bà được đưa về nhà rồi không chịu trở lại. Chính văn ghi Biện thị làm kế thất đầu thời Kiến An; không lấy một mốc ngày cụ thể ngoài những gì sách ghi.
+Nhưng câu chuyện đau nhất của Uyển chưa kết thúc ở chiến trường. Tào Tháo còn phải trở về với một gia đình đã mất con. Ngụy lược trong Bùi chú kể Đinh phu nhân, người nuôi Tào Ngang sau khi mẹ ruột ông chết, trách Tào vì cái chết của Ngang. Bà được đưa về nhà rồi không chịu trở lại. Chính văn ghi Biện thị làm kế thất đầu thời Kiến An; không lấy một mốc ngày cụ thể ngoài những gì sách ghi.
 
 **Tào Ngang, Tào An Dân và Điển Vi không trở về từ Uyển.** Ba người có vai trò khác nhau; không biến sự hy sinh của họ thành cùng một câu chuyện văn học.
 
@@ -49,7 +53,7 @@ Tào lui về Vũ Âm. Trương Tú về Nhương, liên kết Lưu Biểu. Tron
 
 Trong tình thế hỗn loạn có một thuộc tướng là Vu Cấm. Tiểu truyện kể ông giữ quân có tổ chức và xử lý những người thuộc Thanh Châu binh đi cướp bóc. Nhớ tập 7, Thanh Châu binh là lực lượng được tuyển sau việc quân Khăn Vàng đầu hàng. Được tuyển vào quân chính quy không có nghĩa mọi thành viên luôn giữ kỷ luật. Cũng không vì hành vi của một bộ phận mà quy cả lực lượng đều phạm tội.
 
-Vu Cấm được Tào khen và phong Ích Thọ đình hầu. Việc giữ quân lúc thất thế khác hẳn việc khoe quân số khi đang thắng.
+Vu Cấm được Tào khen và phong Ích Thọ đình hầu. Nhớ rằng quân Thanh Châu từng là một bước ngoặt giúp Tào có lực lượng lớn. Bây giờ, chính việc kiểm soát lực lượng ấy lại trở thành bài toán. Có quân và giữ được kỷ luật của quân là hai chuyện khác nhau.
 
 **Vu Cấm duy trì trật tự khi quân Tào rơi vào cảnh thất bại.**
 
