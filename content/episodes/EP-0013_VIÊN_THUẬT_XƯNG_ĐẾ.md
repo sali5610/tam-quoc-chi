@@ -73,7 +73,7 @@ Hậu Hán thư ghi năm ấy Giang Hoài đói kém, Viên Thuật giết Trầ
 
 Viên Thuật vẫn chưa chết và những người chống ông chưa tạo thành một phe thống nhất. Lữ Bố có thể đánh Thuật hôm nay nhưng không vì vậy mà trở thành người đáng tin cậy của Tào Tháo ngày mai.
 
-Cùng năm 197, ở một mặt trận khác phía nam Hứa, Tào đã tiếp nhận một người đầu hàng. Cuộc tiếp nhận ấy tưởng như giúp bớt một đối thủ, nhưng lại khiến Tào mất những người gần gũi nhất.
+Cùng năm 197, ở một mặt trận khác phía nam Hứa, Tào đã tiếp nhận một người đầu hàng. Tưởng như bớt được một đối thủ. Nhưng nhận hàng và khiến người ta thực lòng phục mình có phải cùng một chuyện?
 
 ---
 
