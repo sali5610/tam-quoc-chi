@@ -89,7 +89,7 @@ Quan Vũ ở Hạ Bì rơi vào tay Tào và được bổ Thiên tướng quân
 
 Trương Tú và Quan Vũ đều có chức trong mạng lưới Tào, với những hoàn cảnh rất khác nhau. Lưu Bị ở phía Viên Thiệu. Tào đã xử lý một cuộc nổi dậy ở Từ Châu, nhưng cuộc đối đầu miền bắc vẫn ở phía trước.
 
-Ở Giang Đông, Tôn Sách vừa mở rộng địa bàn sau khi tuyệt Viên Thuật. Ông còn rất trẻ. Nhưng khi thế lực đang mở rộng, một biến cố bất ngờ sẽ đặt mọi chức vụ, mọi quan hệ mà ông xây dựng vào tay người em trai.
+Ở Giang Đông, Tôn Sách vừa mở rộng địa bàn sau khi tuyệt Viên Thuật. Ông còn rất trẻ. Cơ nghiệp ấy đang mở rộng, nhưng liệu nó có đứng vững nếu thiếu chính người đã gây dựng nó?
 
 ---
 
