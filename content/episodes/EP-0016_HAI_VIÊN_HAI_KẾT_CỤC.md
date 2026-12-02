@@ -3,7 +3,7 @@
 
 **Năm 199, một người họ Viên lấy được vùng đất của đối thủ lớn nhất miền bắc. Người họ Viên kia lại không còn đủ sức giữ chính cơ nghiệp mình từng dựng.**
 
-Viên Thiệu và Viên Thuật cùng xuất thân từ gia tộc có nhiều đời làm quan lớn, nhưng từ những tập đầu đã đứng ở hai mạng lưới đối địch. Thuật tự xưng thiên tử năm 197; Thiệu vẫn mở rộng lực lượng dưới danh nghĩa nhà Hán. Không thể lấy sự thăng trầm của người này làm đại diện cho cả gia tộc.
+Viên Thiệu và Viên Thuật cùng xuất thân từ gia tộc có nhiều đời làm quan lớn, nhưng từ những tập đầu đã đứng ở hai mạng lưới đối địch. Thuật tự xưng thiên tử năm 197; Thiệu vẫn mở rộng lực lượng dưới danh nghĩa nhà Hán. Cùng một gia thế, cùng một thời loạn, nhưng hai người đã chọn hai con đường. Đến năm 199, hãy nhìn xem cái họ Viên còn đem lại được gì cho mỗi người.
 
 ## Miền bắc: căn cứ cuối cùng của Công Tôn Toản
 
@@ -27,7 +27,7 @@ Viên Thiệu giao Thanh Châu cho con cả Viên Đàm, U Châu cho Viên Hy v�
 
 **Viên Thiệu có thế lực trên bốn châu, nhưng các vùng ấy được quản qua những đầu mối khác nhau.**
 
-Trong gia tộc, việc mỗi người có một địa bàn tạo nên một cấu trúc quyền lực. Chưa kể tranh chấp kế vị ở đây, vì chưa đến mốc lịch sử. Chỉ cần nhớ Cư Thụ đã nêu sự dè dặt về phương án ấy.
+Nhìn từ ngoài, nhà họ Viên đang lớn mạnh: con cháu giữ những vùng đất rộng. Nhìn vào trong, mỗi người lại có một đầu mối quyền lực riêng. Cư Thụ từng can chuyện đón vua; lần này ông lại can chuyện chia địa bàn. Hãy nhớ lời can ấy.
 
 [Chính sử] EVD-B04-043,088 — 《三國志》[卷1](https://zh.wikisource.org/wiki/三國志/卷01), [卷6〈袁紹傳〉](https://zh.wikisource.org/wiki/三國志/卷06). [Bùi chú] EVD-B04-157 — quyển 6 dẫn 《九州春秋》.
 
@@ -45,9 +45,9 @@ Năm 199, Tào Nhân, Sử Hoán cùng lực lượng của Tào đánh phe Tuy 
 
 ## Hoàng đế tự lập không còn nơi nương tựa
 
-Ở phía nam, Viên Thuật đã mất nhiều chỗ dựa. Tôn Sách cắt quan hệ; cuộc kết thân với Lữ Bố không thành; các chiến dịch năm 197 không đem lại một trật tự đủ sức nuôi bộ máy. Đến năm 199, Thuật gặp cảnh thiếu nguồn lực và tìm tới nhóm Trần Giản, Lôi Bạc ở Tiềm Sơn nhưng bị từ chối.
+Trong lúc Viên Thiệu có thêm đất để giao cho con cháu, người họ Viên ở phía nam lại phải tìm một nơi chịu chứa mình. Tôn Sách cắt quan hệ; cuộc kết thân với Lữ Bố không thành; các chiến dịch năm 197 không đem lại một trật tự đủ sức nuôi bộ máy. Đến năm 199, Thuật gặp cảnh thiếu nguồn lực và tìm tới nhóm Trần Giản, Lôi Bạc ở Tiềm Sơn nhưng bị từ chối.
 
-Thuật gửi lời muốn chuyển đế hiệu cho Viên Thiệu. Viên Đàm được sai đón ông. Hai người họ Viên từng đứng ở các liên minh đối địch, nhưng khi Thuật không còn giữ nổi căn cứ, ông lại tìm tới mạng lưới miền bắc.
+Thuật gửi lời muốn chuyển đế hiệu cho Viên Thiệu. Viên Đàm được sai đón ông. Nhớ năm 197, Viên Thuật tự đặt mình lên trên các bề tôi nhà Hán. Hai năm sau, chính ông muốn chuyển cái đế hiệu ấy cho người họ hàng từng đứng ở phía đối địch. Từ chỗ muốn người khác công nhận mình là thiên tử, ông nay cần người khác tiếp nhận mình.
 
 Tào Tháo phái Lưu Bị cùng Chu Linh và Lộ Chiêu chặn đường Thuật. Lưu Bị đang ở dưới sự bảo trợ của Tào sau khi Hạ Bì thất thủ. Nhiệm vụ ấy đưa ông ra khỏi Hứa, nhưng chưa kể cuộc thay đổi phe của Lưu ở tập này.
 
@@ -65,7 +65,7 @@ Viên Thuật không đến được chỗ Viên Thiệu. Ông chết vào thán
 
 Từ Cầu, người từng làm quan nhà Hán và tham gia dẹp Khăn Vàng, được triệu làm Đình úy — quan coi việc tư pháp — sau khi triều đình dời đô. Nhưng ông bị Viên Thuật giữ và không chịu nhận chức thượng công mà Thuật trao.
 
-Hậu Hán thư ghi sau khi Thuật chết, Từ Cầu lấy được ngọc tỷ mà Thuật chiếm và đưa về triều đình. Đó là một chi tiết có nguồn riêng, không phải giấy xác nhận toàn bộ chuyện chiếc ấn đã đi qua tay từng nhân vật như trong tiểu thuyết.
+Hậu Hán thư ghi sau khi Thuật chết, Từ Cầu lấy được ngọc tỷ mà Thuật chiếm và đưa về triều đình. Chiếc ấn trở lại triều đình, còn người từng giữ nó đã chết. Câu chuyện ngọc tỷ từ những tập trước có thêm một mắt xích được sử ghi, dù hành trình đầy đủ của nó vẫn chưa thể xác nhận.
 
 [Sử liệu khác] EVD-B04-144 — 《後漢書》[卷48〈徐璆傳〉](https://zh.wikisource.org/wiki/後漢書/卷48).
 
