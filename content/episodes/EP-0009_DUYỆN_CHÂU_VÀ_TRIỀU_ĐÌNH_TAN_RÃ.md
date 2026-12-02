@@ -115,7 +115,7 @@ Viên Thiệu đã được triều đình bổ Hữu tướng quân vào tháng
 
 [Sử liệu khác] EVD-B03-049,051,072 — 《資治通鑑》[卷61](https://zh.wikisource.org/wiki/資治通鑑/卷061), 《後漢書》[卷9](https://zh.wikisource.org/wiki/後漢書/卷9). [Chính sử]/[Bùi chú] EVD-B03-073 — 《三國志》[卷6〈袁紹傳〉](https://zh.wikisource.org/wiki/三國志/卷06).
 
-Trong khi chuyện đón vua còn gây tranh luận ở phe Viên Thiệu, Tào Tháo đã lấy lại phần lớn Duyện Châu trong năm 195. Ông sắp nhận được một thứ mà lời mời của quan lại địa phương ba năm trước chưa đem lại. **Tháng mười, thiên tử chính thức bổ Tào Tháo làm Duyện Châu mục.** Hãy đối chiếu với tập 7: năm 192 là Bảo Tín và quan lại địa phương đón ông về; năm 195 mới có mốc bổ nhiệm từ hoàng đế mà Vũ Đế kỷ ghi. Hai chuyện không phải một lần nhận chức.
+Trong một tuyến khác của năm 195, Tào Tháo đã lấy lại phần lớn Duyện Châu. Ông sắp nhận được một thứ mà lời mời của quan lại địa phương ba năm trước chưa đem lại. **Tháng mười, thiên tử chính thức bổ Tào Tháo làm Duyện Châu mục.** Hãy đối chiếu với tập 7: năm 192 là Bảo Tín và quan lại địa phương đón ông về; năm 195 mới có mốc bổ nhiệm từ hoàng đế mà Vũ Đế kỷ ghi. Hai chuyện không phải một lần nhận chức.
 
 Tháng chạp, Ung Khâu thất thủ, Trương Siêu chết. Trương Mạc tìm sự cứu viện của Viên Thuật nhưng bị chính người của mình giết trước khi đến nơi. Người từng được Tào Tháo gửi gắm gia đình đã kết thúc con đường của mình sau cuộc nổi dậy. Bùi chú có lời kể về việc Trương Mạc khuyên Viên Thuật không nên có tham vọng xưng đế, nhưng chính chú giả nêu vấn đề về sự phù hợp của nguồn; không dùng lời đó như phát ngôn chắc chắn năm 195.
 
