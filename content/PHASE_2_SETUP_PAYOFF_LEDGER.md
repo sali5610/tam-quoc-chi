@@ -65,3 +65,18 @@ The following supersedes the earlier BATCH-04 OPEN planning rows and updates the
 | EP18 Tôn Quyền tiếp quản, các quận chưa hoàn toàn phục | Future Jiangdong consolidation; no formal Ngô yet | 060–061,067 | OPEN |
 
 Three trajectories from EP01–02 remain PARTIAL: Cao's northern unification, Liu's future base and the formation of the three states are not yet written. Dates within the same period are parallel, not causal links.
+
+
+## Storytelling recovery — editorial continuity review (2026-12-02)
+Existing B04 payoff statuses remain valid. No new historical event is introduced; PAID refers to prose, not causal proof or PO acceptance. Additional explicit callbacks in the edited narrative:
+
+| Setup | Payoff / promised question | Evidence | Status |
+|---|---|---|---|
+| EP03 Đinh Nguyên; EP06 Đổng Trác | EP15 Lưu Bị recalls both former masters after Lữ Bố surrenders | EVD-B04-035,037 | PAID |
+| EP07 Thanh Châu binh recruited | EP14 Vu Cấm restores discipline after defeat; distinguish offenders from entire force | EVD-B03-004; EVD-B04-030,149 | PAID |
+| EP13 Trần Khuê blocks marriage, Trần Đăng receives office | EP15 Trần Đăng assists campaign against Lữ | EVD-B04-023–024,090,132 | PAID |
+| EP14 Uyển and family loss | EP17 Giả Hủ advises Trương Tú to submit; personal loss does not determine later alliance | EVD-B04-028,063,077,141 | PAID |
+| EP16 Cư Thụ warns against distributing territory among relatives | Future Yuan succession and territorial fragmentation; no asserted causal certainty | EVD-B04-088,157 | OPEN |
+| EP15 Trương Liêu / Tang Bá enter Cao's network | Future roles to be researched at their chronological beats | EVD-B04-037,114,131,137 | OPEN |
+
+Editorial recovery checked openings and endings of EP01–18, plus the changed prose of EP07,09–18 against the prior revision. Preserved historical source and literary comparison layers. Do not interpret parallel timelines as exact simultaneity. Runtime QA and PO acceptance are separate.
