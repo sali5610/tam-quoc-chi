@@ -5,7 +5,11 @@
 
 Cha ông, Tôn Kiên, từng chống Đổng Trác và mất trong chiến tranh với lực lượng Kinh Châu của Lưu Biểu. Tập 9 đã dừng ở Lịch Dương: Tôn Sách được Viên Thuật giao quân, Chu Du mang lực lượng tới hỗ trợ. Giờ theo chân hai người qua tuyến Giang Đông, vùng đất bên hạ lưu Trường Giang, không phải một quốc gia Ngô đã thành lập.
 
+Tôn Kiên mất, nhưng những người từng phục vụ ông vẫn còn. Con trai ông có một cơ hội dựng lại cơ nghiệp, với một điều khá oái oăm: lực lượng ban đầu lại do một người khác cấp. Viên Thuật giúp Tôn Sách có quân; còn quân ấy sẽ đem lại quyền lực cho ai?
+
 ## Bên kia sông có chủ rồi
+
+Bên kia Trường Giang không phải vùng đất bỏ trống chờ một anh hùng đến nhận. Ở đó đã có quan do nhà Hán bổ nhiệm, có quân và có những người đang giữ lợi ích riêng. Ngay cả họ hàng Tôn Sách cũng đã bị đẩy khỏi địa bàn.
 
 Lưu Do là thứ sử Dương Châu do triều đình bổ nhiệm. Ông có danh nghĩa của nhà Hán, không phải chỉ là một kẻ cản đường vô danh. Khi ông đến địa bàn, các lực lượng liên quan tới Viên Thuật ở Đan Dương cũng phải thay đổi vị trí.
 
@@ -25,6 +29,8 @@ Chu Du truyện kể những địa danh Hoành Giang, Đương Lợi, Mạt Lă
 
 ## Một cuộc chạm mặt chưa kết thúc bằng việc thu hàng
 
+Thái Sử Từ đáng nhớ không chỉ vì từng giao tranh trực tiếp với Tôn Sách. Điều thú vị hơn nằm ở phần sau: một người từng đứng bên kia chiến tuyến lại được chính đối thủ dùng. Nhưng đừng vội nối hai biến cố thành một màn thu phục ngay tại chỗ.
+
 Trong phe Lưu Do có Thái Sử Từ, một người đang làm nhiệm vụ trinh sát. Tiểu truyện của ông kể cuộc gặp Tôn Sách tại Thần Đình, hai người trực tiếp giao tranh, rồi khi lực lượng hai bên xuất hiện thì tách ra.
 
 **Cuộc giao tranh ở Thần Đình chưa phải lúc Thái Sử Từ đầu hàng.**
@@ -41,6 +47,8 @@ Thái Sử Từ từ một thuộc hạ của người bị đánh bật khỏi 
 
 ## Giành được đất, phải có người cai quản
 
+Đánh thắng một người là chuyện của chiến trường. Thay người cai quản cả một quận lại là chuyện của quyền lực lâu dài. Từ đây, hãy để ý những cái tên từng đi theo Tôn Kiên: cơ nghiệp của người cha vẫn để lại những mối nối cho người con.
+
 Vương Lãng là thái thú Cối Kê, một quận ven biển phía đông, được nhà Hán bổ nhiệm. Ngu Phiên, người làm việc trong bộ máy của ông, khuyên tránh đối đầu. Vương Lãng cho rằng mình là quan nhà Hán thì phải giữ thành. Ông thất bại, chạy tới Đông Dã rồi hàng Tôn Sách.
 
 Vì sao một người có chức hợp pháp lại chịu thua người có lực lượng mạnh hơn? Danh nghĩa bổ nhiệm không tự biến thành quân, lương và sự kiểm soát địa bàn. Trường hợp Vương Lãng là mặt còn lại của câu chuyện ở Hứa: triều đình có thể đặt người vào một vị trí, nhưng không còn đủ lực để bảo đảm người đó giữ được vị trí ấy.
@@ -56,6 +64,8 @@ Sách dùng Trương Chiêu, Trương Hoành, Tần Tùng và Trần Đoan tham 
 [Chính sử] EVD-B04-065,068,078,093 — 《三國志》[卷46](https://zh.wikisource.org/wiki/三國志/卷46), [卷13〈王朗傳〉](https://zh.wikisource.org/wiki/三國志/卷13), [卷55〈程普傳〉](https://zh.wikisource.org/wiki/三國志/卷55). [Bùi chú] Vương Lãng truyện dẫn 《漢晉春秋》.
 
 ## Căn cứ riêng chưa phải một nước riêng
+
+> [Châm biếm của biên tập] Viên Thuật cấp quân cho thuộc hạ đi mở rộng địa bàn. Đến lúc địa bàn ấy được điều hành bởi mạng lưới của thuộc hạ, câu hỏi ai mới là chủ thực sự bắt đầu khó trả lời hơn nhiều.
 
 Tôn Sách truyện ca ngợi quân lệnh nghiêm và dân hướng về lực lượng của ông. Đó là đánh giá của bản truyện, không phải khảo sát ý kiến của mọi cư dân Giang Đông. Các cuộc chống cự của Lưu Do, Vương Lãng và nhóm địa phương vẫn là phần của lịch sử; không thể lấy lời khen về quân kỷ để xóa đi sự cưỡng ép trong chiến tranh.
 
