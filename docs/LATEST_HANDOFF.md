@@ -1,3 +1,10 @@
+# Storytelling Quality Recovery — QA complete; release approval pending (2026-12-03)
+
+- DEC-STORY-050 records prior PO scope approval. Draft PR #8, branch `editorial/storytelling-recovery`; exact tested candidate **395d0209bd34921a06c72227b2dda6401bd49078**, [CI 46933481873](https://github.com/sali5610/tam-quoc-chi/actions/runs/46933481873) SUCCESS, job 143648649611; verified actual job steps/log. Candidate c26782a also passed CI 46931387315; later delta only handoff. Earlier Wiki reference anchor build failure repaired in e055ed5. All existing build, 71 visual records/18 episodes, 59 spoiler boundaries on both browsers, navigation, bookmark, Wiki 121 profiles/230 snapshots, Atlas B03/B04, mobile/tablet, motion/reduced-motion checks passed. Capture steps succeeded; full manual screenshot review and physical devices NOT TESTED. Subjective narrative quality still requires PO reading; no new exhaustive historical research sweep. No release yet.
+- Compared candidate against main a46050a5670f9e562f16546041527589ce3afe20: 11 episode files (07,09–18), ledger, Wiki context anchors and handoff only. No source registry, runtime, assets or workflow change. Final decision/handoff delta docs only. Previous seal Publish 46264628652 SUCCESS head 535e1eb00cec404ae5208ea0ce43a5b9e3368b7a; public SHA not independently fetched here. Prior documented release URL canonical root. Next obtain explicit PO release approval; verify exact tested content and docs-only delta, publish once using existing release mechanism, check live SHA and regression. Do not open B05 before recovery release decision. No deploy by this QA checkpoint.
+
+---
+
 # Storytelling Quality Recovery — runtime QA BLOCKED (2026-12-03)
 
 - Draft PR #8 open, exact content candidate `c26782ad0093ac66c5fc7f77f477ffce7d83f58b`; main `a46050a5670f9e562f16546041527589ce3afe20`. Rechecked branch runs plus exact candidate push, pull_request and workflow_dispatch queries: no new run. Latest listed CI remains old failing `46898664354` at `d0c2b425`, before ten Wiki context anchor repairs. Do not rerun that old SHA as evidence for current candidate.
