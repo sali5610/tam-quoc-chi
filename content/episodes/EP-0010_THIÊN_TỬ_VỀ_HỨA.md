@@ -9,8 +9,6 @@ Nhà Hán vẫn có hoàng đế. Vẫn có quan lại, vẫn có lễ tế tr�
 
 ## Về kinh đô mà chưa có kinh đô
 
-Hãy nhớ cảnh Đổng Trác phá Lạc Dương ở tập 4. Sáu năm sau, hậu quả vẫn còn đó. Trở về nhà không có nghĩa là còn nhà để ở. Người được cả thiên hạ gọi là thiên tử vẫn phải trông vào lương thực của những người có quân.
-
 Tháng giêng âm lịch, tại An Ấp, Hiến Đế làm lễ tế trời và đổi niên hiệu thành Kiến An. Một triều đại vẫn giữ được nghi lễ, nhưng chưa giải quyết được chuyện sống chung giữa các lực lượng cầm quân. Tháng hai, Hàn Xiêm đánh Đổng Thừa; những người từng góp sức hộ tống vua năm trước lại xung đột với nhau.
 
 Trương Dương, người đã cung ứng cho triều đình ở An Ấp, muốn vua về Lạc Dương. Ông giao Đổng Thừa sửa sang cung điện. Triệu Kỳ, một quan nhà Hán, vận động Lưu Biểu ở Kinh Châu hỗ trợ. Tháng năm, vua yêu cầu được hộ tống; tháng sáu tới Văn Hỷ, tháng bảy tới Lạc Dương.
@@ -23,21 +21,17 @@ Trương Dương, người đã cung ứng cho triều đình ở An Ấp, muố
 
 ## Hai phe từng có cùng một cơ hội
 
-Cùng một cơ hội, hai cách lựa chọn. Viên Thiệu có thế lực lớn ở miền bắc, nhưng không đón vua. Tào Tháo thì đã bắt đầu tìm cách đưa triều đình về phía mình. Điều đáng theo dõi không phải ai nghĩ ra ý tưởng trước, mà là ai biến nó thành quyền lực thật.
-
 Tào Tháo muốn đón thiên tử. Tuân Úc và Trình Dục khuyên ông làm việc này; Tào Hồng được cử đi trước nhưng bị ngăn. Đưa vua về không đơn giản là gửi một lời mời, bởi đoàn triều đình còn nằm giữa các nhóm quân sự có lợi ích khác nhau.
 
 Ở phía Viên Thiệu, nhớ cuộc tranh luận cuối tập 9? Cư Thụ đề xuất đưa vua về; Viên Thiệu không theo phương án ấy. Nhưng chuyện Quách Đồ đứng bên nào không được các sách kể giống nhau.
 
 > [Sử liệu mâu thuẫn] Chính văn Viên Thiệu truyện ghi Quách Đồ từng khuyên đón vua về Nghiệp. Hiến đế truyện trong Bùi chú lại ghi Quách Đồ và Thuần Vu Quỳnh phản đối đề nghị của Cư Thụ. Bùi Tùng Chi chỉ ra sự khác biệt. Câu thường được nhắc là “挾天子而令諸侯” — mượn thế thiên tử để ra lệnh chư hầu — nằm trong lời bàn ở nguồn chú dẫn, không phải lời tuyên bố nguyên văn của Tào Tháo.
 
-Tào không phải người đầu tiên nghĩ đến sức mạnh của danh nghĩa nhà Hán. Điểm khác biệt là ông đi đến chỗ thực hiện được một phương án, trong khi Viên Thiệu không làm vậy.
+Viên Thiệu đã để cơ hội ấy qua đi. Tào Tháo vẫn còn phải giải quyết một việc: đón được vua rồi, sẽ đặt triều đình ở đâu?
 
 [Chính sử] EVD-B04-004,079 — 《三國志》[卷1](https://zh.wikisource.org/wiki/三國志/卷01), [卷6〈袁紹傳〉](https://zh.wikisource.org/wiki/三國志/卷06). [Bùi chú] EVD-B04-080 — quyển 6 dẫn 《獻帝傳》.
 
 ## Một địa chỉ mới, một trật tự mới
-
-Đổng Chiêu đang đề xuất một việc có hậu quả lớn hơn chuyện chuyển chỗ ở: nơi triều đình làm việc cũng sẽ là nơi các quan phải tìm đến để giải quyết chính sự. Hứa không chỉ là địa danh mới trên bản đồ.
 
 Tào đến Lạc Dương, được trao tiết việt và quyền lục thượng thư sự. Nói đơn giản, ông có thêm thẩm quyền được triều đình thừa nhận và tham gia điều hành việc của cơ quan xử lý chính sự trung ương. Nhưng kinh thành bị phá hủy, còn căn cứ của ông lại nằm ở phía đông.
 
@@ -69,9 +63,7 @@ Cũng đừng vội kết luận vua đã được tự do. Hiến Đế kỷ gh
 
 ## Cứu triều đình rồi lấy gì nuôi quân?
 
-Nhớ cái đói từng khiến hai đối thủ ở Duyện Châu phải ngừng giằng co không? Đến đây, lời khuyên tích lương của Mao Giới mới thực sự được trả lại ý nghĩa. Có người đứng tên triều đình, có người làm ruộng nuôi bộ máy: thiếu một trong hai, cơ nghiệp cũng khó đứng vững.
-
-Ở tập 7, Mao Giới từng khuyên Tào phò thiên tử và tích quân lương. Tập 9 cho thấy châu chấu và đói kém đủ sức khiến cả Tào lẫn Lữ Bố phải ngừng giằng co. Năm 196, hai phần của lời khuyên ấy bắt đầu có hình hài cụ thể, nhưng không phải do một người làm tất cả.
+Ở tập 7, Mao Giới từng khuyên Tào phò thiên tử và tích quân lương. Tập 9 cho thấy châu chấu và đói kém đủ sức khiến cả Tào lẫn Lữ Bố phải ngừng giằng co. Năm 196, Tào đã đón được thiên tử. Nửa còn lại của lời khuyên vẫn phải thực hiện: lấy gì nuôi cả quân đội lẫn bộ máy mới?
 
 Táo Chi và Hàn Hạo là những người được Vũ Đế kỷ nêu trong đề nghị đồn điền. Nhậm Tuấn được giao chức Điển nông trung lang tướng, phụ trách việc tổ chức canh tác. Đồn điền ở đây là hình thức tổ chức sản xuất dưới sự quản lý của chính quyền để tạo nguồn lương, không phải phép màu khiến mọi nhà dân tự nhiên hết đói.
 
