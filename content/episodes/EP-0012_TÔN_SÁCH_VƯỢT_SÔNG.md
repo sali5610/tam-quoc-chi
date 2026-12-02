@@ -29,8 +29,6 @@ Chu Du truyện kể những địa danh Hoành Giang, Đương Lợi, Mạt Lă
 
 ## Một cuộc chạm mặt chưa kết thúc bằng việc thu hàng
 
-Thái Sử Từ đáng nhớ không chỉ vì từng giao tranh trực tiếp với Tôn Sách. Điều thú vị hơn nằm ở phần sau: một người từng đứng bên kia chiến tuyến lại được chính đối thủ dùng. Nhưng đừng vội nối hai biến cố thành một màn thu phục ngay tại chỗ.
-
 Trong phe Lưu Do có Thái Sử Từ, một người đang làm nhiệm vụ trinh sát. Tiểu truyện của ông kể cuộc gặp Tôn Sách tại Thần Đình, hai người trực tiếp giao tranh, rồi khi lực lượng hai bên xuất hiện thì tách ra.
 
 **Cuộc giao tranh ở Thần Đình chưa phải lúc Thái Sử Từ đầu hàng.**
@@ -46,8 +44,6 @@ Thái Sử Từ từ một thuộc hạ của người bị đánh bật khỏi 
 [Chính sử]/[Bùi chú] EVD-B04-070–072 — 《三國志》[卷49〈太史慈傳〉](https://zh.wikisource.org/wiki/三國志/卷49), dẫn 《吳歷》. [Tiểu thuyết] EVD-B04-101 — [hồi 15](https://zh.wikisource.org/wiki/三國演義/第015回).
 
 ## Giành được đất, phải có người cai quản
-
-Đánh thắng một người là chuyện của chiến trường. Thay người cai quản cả một quận lại là chuyện của quyền lực lâu dài. Từ đây, hãy để ý những cái tên từng đi theo Tôn Kiên: cơ nghiệp của người cha vẫn để lại những mối nối cho người con.
 
 Vương Lãng là thái thú Cối Kê, một quận ven biển phía đông, được nhà Hán bổ nhiệm. Ngu Phiên, người làm việc trong bộ máy của ông, khuyên tránh đối đầu. Vương Lãng cho rằng mình là quan nhà Hán thì phải giữ thành. Ông thất bại, chạy tới Đông Dã rồi hàng Tôn Sách.
 
@@ -69,7 +65,7 @@ Sách dùng Trương Chiêu, Trương Hoành, Tần Tùng và Trần Đoan tham 
 
 Tôn Sách truyện ca ngợi quân lệnh nghiêm và dân hướng về lực lượng của ông. Đó là đánh giá của bản truyện, không phải khảo sát ý kiến của mọi cư dân Giang Đông. Các cuộc chống cự của Lưu Do, Vương Lãng và nhóm địa phương vẫn là phần của lịch sử; không thể lấy lời khen về quân kỷ để xóa đi sự cưỡng ép trong chiến tranh.
 
-Đến đây, có một khác biệt đáng chú ý giữa ba tuyến trong batch: Tào Tháo dựa vào triều đình ở Hứa, Lưu Bị mất căn cứ lớn và cần sự hỗ trợ để tồn tại, còn Tôn Sách mở rộng mạng lưới quận huyện từ một lực lượng do Viên Thuật cấp.
+Cùng lúc Tào Tháo đưa triều đình về Hứa và Lưu Bị phải quay lại Tiểu Bái, Tôn Sách đang đặt người của mình vào các quận Giang Đông. Ba người có ba hoàn cảnh khác nhau. Riêng Tôn Sách còn một mối quan hệ chưa thể bỏ qua: Viên Thuật, người đã cấp quân cho ông từ đầu.
 
 [Chính sử] EVD-B04-020,065 — 《三國志》[卷46](https://zh.wikisource.org/wiki/三國志/卷46).
 
@@ -77,7 +73,7 @@ Tôn Sách truyện ca ngợi quân lệnh nghiêm và dân hướng về lực 
 
 Tôn Sách chưa xưng vương, chưa có nước Ngô. Ông vẫn đang hoạt động trong một thế giới mà danh nghĩa nhà Hán còn giá trị. Nhưng chính người từng giao quân cho ông sắp làm một việc có thể thay đổi quan hệ ấy.
 
-Năm 197, Viên Thuật không còn hài lòng với việc chỉ cai quản một vùng. Nếu tự xưng thiên tử, ông sẽ buộc những người từng theo mình lựa chọn: tiếp tục nhận quyền từ ông, hay công khai đứng về một triều đình khác?
+Năm 197, Viên Thuật sẽ tự xưng thiên tử. Tôn Sách từng nhận quân từ Thuật, nhưng vẫn mang danh nghĩa nhà Hán. Khi hai mối quan hệ ấy không còn đứng chung được nữa, ông sẽ chọn bên nào?
 
 ---
 
