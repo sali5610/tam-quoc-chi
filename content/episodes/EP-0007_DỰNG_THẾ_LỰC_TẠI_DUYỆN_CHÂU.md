@@ -37,7 +37,7 @@ Chiến sự kéo dài đến mùa đông năm 192. Vũ Đế kỷ ghi lực lư
 
 ## Có quân rồi, còn cần người làm việc
 
-Một người cầm quân không thể tự chạy hết các công việc của cả một châu. Tào Tháo có thêm một tài nguyên quan trọng không kém quân Thanh Châu: những người biết xử lý quan hệ địa phương và tính đường lâu dài.
+Bảo Tín đã chết. Quân Thanh Châu vừa được tuyển. Ai sẽ giúp Tào Tháo biến một châu vừa trải qua chiến tranh thành nơi có thể nuôi quân và giữ dân? Ba người sau đây đáng nhớ không chỉ vì chức quan của họ, mà vì những bài toán họ giúp Tào giải quyết.
 
 **Tuân Úc** xuất thân từ một gia tộc sĩ nhân, vốn ở chỗ Viên Thiệu. Năm 191, ông đã rời Viên Thiệu để theo Tào Tháo, làm tư mã, một chức phụ tá trong bộ máy quân sự. Nghĩa là ông đã có mặt trước khi Tào Tháo tiếp quản Duyện Châu, chứ không phải đợi tuyển người sau chiến thắng Khăn Vàng. Về sau, chính người phụ tá ấy sẽ phải giúp giữ căn cứ trong lúc chủ tướng đi xa.
 
@@ -71,7 +71,7 @@ Sang mùa xuân năm 193, **Lưu Biểu**, người đứng đầu Kinh Châu m�
 
 ## Miền bắc: có danh nghĩa chưa chắc giữ được mạng
 
-Tách khỏi câu chuyện Duyện Châu một lát, ở **U Châu**, cuộc tranh quyền diễn ra giữa hai người mà ta đã gặp khi Viên Thiệu từng đề nghị lập một hoàng đế khác.
+Ở Duyện Châu, quan lại địa phương vừa chọn một người có quân để đứng ra cai quản. Còn tại **U Châu**, người cai quản và người có quân lại đang đối đầu nhau. Cả hai từng xuất hiện trong câu chuyện Viên Thiệu đề nghị lập một hoàng đế khác.
 
 **Lưu Ngu** thuộc hoàng tộc và giữ vị trí cai quản U Châu, từng từ chối lời đề nghị tôn mình làm vua. **Công Tôn Toản** có lực lượng quân sự riêng. Hai người bất hòa về việc sử dụng binh lực, cung ứng và cách quân lính đối xử với dân địa phương. Năm 193, Lưu Ngu tiến hành đối phó Công Tôn Toản; sử liệu ghi ông dặn không làm hại người khác, chỉ nhằm Bá Khuê, tức Công Tôn Toản. Tuy nhiên, chính nguồn đó cũng ghi việc xử tử Trình Tự. Không biến lời dặn thành bằng chứng rằng mọi hành động của Lưu Ngu đều nhân từ.
 
