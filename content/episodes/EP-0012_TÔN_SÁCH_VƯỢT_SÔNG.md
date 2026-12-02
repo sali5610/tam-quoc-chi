@@ -65,7 +65,7 @@ Sách dùng Trương Chiêu, Trương Hoành, Tần Tùng và Trần Đoan tham 
 
 Tôn Sách truyện ca ngợi quân lệnh nghiêm và dân hướng về lực lượng của ông. Đó là đánh giá của bản truyện, không phải khảo sát ý kiến của mọi cư dân Giang Đông. Các cuộc chống cự của Lưu Do, Vương Lãng và nhóm địa phương vẫn là phần của lịch sử; không thể lấy lời khen về quân kỷ để xóa đi sự cưỡng ép trong chiến tranh.
 
-Cùng lúc Tào Tháo đưa triều đình về Hứa và Lưu Bị phải quay lại Tiểu Bái, Tôn Sách đang đặt người của mình vào các quận Giang Đông. Ba người có ba hoàn cảnh khác nhau. Riêng Tôn Sách còn một mối quan hệ chưa thể bỏ qua: Viên Thuật, người đã cấp quân cho ông từ đầu.
+Trong giai đoạn Tào Tháo đưa triều đình về Hứa và Lưu Bị phải quay lại Tiểu Bái, Tôn Sách cũng đang xây dựng mạng lưới cai quản Giang Đông. Ba người có ba hoàn cảnh khác nhau. Riêng Tôn Sách còn một mối quan hệ chưa thể bỏ qua: Viên Thuật, người đã cấp quân cho ông từ đầu.
 
 [Chính sử] EVD-B04-020,065 — 《三國志》[卷46](https://zh.wikisource.org/wiki/三國志/卷46).
 
