@@ -27,7 +27,7 @@ Viên Thiệu giao Thanh Châu cho con cả Viên Đàm, U Châu cho Viên Hy v�
 
 **Viên Thiệu có thế lực trên bốn châu, nhưng các vùng ấy được quản qua những đầu mối khác nhau.**
 
-Nhìn từ ngoài, nhà họ Viên đang lớn mạnh: con cháu giữ những vùng đất rộng. Nhìn vào trong, mỗi người lại có một đầu mối quyền lực riêng. Cư Thụ từng can chuyện đón vua; lần này ông lại can chuyện chia địa bàn. Hãy nhớ lời can ấy.
+Nhìn từ ngoài, nhà họ Viên đang lớn mạnh: con cháu giữ những vùng đất rộng. Nhìn vào trong, mỗi người lại có một đầu mối quyền lực riêng. Cư Thụ từng khuyên Viên Thiệu đón vua; lần này ông can việc chia địa bàn. Hãy nhớ lời can ấy.
 
 [Chính sử] EVD-B04-043,088 — 《三國志》[卷1](https://zh.wikisource.org/wiki/三國志/卷01), [卷6〈袁紹傳〉](https://zh.wikisource.org/wiki/三國志/卷06). [Bùi chú] EVD-B04-157 — quyển 6 dẫn 《九州春秋》.
 
