@@ -1,3 +1,11 @@
+# Storytelling Quality Recovery — runtime QA BLOCKED (2026-12-03)
+
+- Draft PR #8 open, exact content candidate `c26782ad0093ac66c5fc7f77f477ffce7d83f58b`; main `a46050a5670f9e562f16546041527589ce3afe20`. Rechecked branch runs plus exact candidate push, pull_request and workflow_dispatch queries: no new run. Latest listed CI remains old failing `46898664354` at `d0c2b425`, before ten Wiki context anchor repairs. Do not rerun that old SHA as evidence for current candidate.
+- Static checks: 95/95 Wiki context and 59/59 scene-gate text anchors at `9c4caac`; at `c26782a`, all 36 B04 Atlas event anchors present and all 36 B04 diagram anchors match exactly one line using existing validator matching rules. Local runtime alternative blocked: container git ls-remote to GitHub fails DNS, cannot obtain repository/dependencies for full local build. Connector does not expose workflow dispatch. No production workflow triggered, no additional runtime changes or deploy.
+- Next required action: manually run existing React integration build (`react-ci.yml`) on `editorial/storytelling-recovery`; inspect run's exact SHA and results. This handoff-only commit changes no app or content. Build and browser QA BLOCKED, NOT TESTED for current candidate. No release approval, no B05. Final decision log pending completed QA.
+
+---
+
 # Storytelling Quality Recovery — integration blocker repaired (2026-12-02)
 
 - Draft PR #8 opened for non-deploy CI; main remains `a46050a5670f9e562f16546041527589ce3afe20`. Earlier branch CI run 46898664354 / job 143521884875 FAIL at npm run build: `Invalid Wiki reference-only context dong-zhuo|ep-0015`. Full changed-episode scan found ten stale reference-only text anchors, zero stale Wiki scene-gate anchors. Visual/art/motion normalized substring check at `b0c20dd` 176/176 PASS (not rendered QA).
