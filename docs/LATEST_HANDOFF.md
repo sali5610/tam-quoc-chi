@@ -1,3 +1,10 @@
+# Storytelling Quality Recovery — integration blocker repaired (2026-12-02)
+
+- Draft PR #8 opened for non-deploy CI; main remains `a46050a5670f9e562f16546041527589ce3afe20`. Earlier branch CI run 46898664354 / job 143521884875 FAIL at npm run build: `Invalid Wiki reference-only context dong-zhuo|ep-0015`. Full changed-episode scan found ten stale reference-only text anchors, zero stale Wiki scene-gate anchors. Visual/art/motion normalized substring check at `b0c20dd` 176/176 PASS (not rendered QA).
+- Atomic fix candidate `e055ed55c0f25ca19dfe646f8834cb16feba9a26`: updated ten context-reference anchors to actual text, preserving IDs, person, episode, kind and reasons; explicitly restored Tôn Kiên name in EP18 recap. Only two files changed from b0c20dd, no validator changes or scope expansion. All ten replacement strings checked in their source paragraphs. Exact candidate full build/browser regression NOT TESTED: GitHub query returned no push or pull_request runs for candidate at check time. Inspect existing CI for #8 and repair remaining blockers; do not merge, deploy or begin B05. Final decision log pending QA. Live SHA not refreshed here.
+
+---
+
 # Storytelling Quality Recovery — editorial QA checkpoint (2026-12-02)
 
 - PO approved recovery before B05: EP01–03 baseline, EP04–09 selective review, EP10–18 two editorial passes. Branch `editorial/storytelling-recovery`, base/main `a46050a5670f9e562f16546041527589ce3afe20`; editorial candidate `430407b1418461ae52f6cd1240e97b19a6cc434b`. Changed 11 episode Markdown files plus existing Setup–Payoff Ledger. No runtime/assets/evidence registry changes. No release authorization or deployment.
