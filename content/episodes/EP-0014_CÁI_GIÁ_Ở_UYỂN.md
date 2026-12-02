@@ -71,7 +71,7 @@ Giả Hủ truyện kể một nghịch lý: có lần ông can Trương Tú tru
 
 ### Tiếp theo — Một món nợ ở Từ Châu
 
-Tào chưa giải quyết dứt điểm Trương Tú; sự đầu hàng tiếp theo của Tú sẽ thuộc năm 199. Nhưng hướng đông lại có một vấn đề đang trở nên cấp bách: Lữ Bố và Lưu Bị không còn duy trì được thế cân bằng tạm thời.
+Tào vẫn chưa giải quyết dứt điểm Trương Tú. Nhưng hướng đông lại có một vấn đề đang trở nên cấp bách: Lữ Bố và Lưu Bị không còn duy trì được thế cân bằng tạm thời.
 
 Người từng được Lữ Bố cứu bằng một phát bắn kích sắp tìm đến Tào Tháo để nhờ giúp. Và người từng chiếm Hạ Bì lúc chủ nhà đi vắng sẽ phải đối mặt với một cuộc vây thành ngay tại đó.
 
