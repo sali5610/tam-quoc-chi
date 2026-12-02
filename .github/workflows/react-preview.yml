@@ -1,4 +1,5 @@
 name: Publish Tam Quốc Chí
+# DEC-STORY-051: PO-approved storytelling recovery; existing release checks unchanged.
 # DEC-UX-049: PO-approved shared UI seal release; existing navigation smoke includes live seal assertions.
 # Release: DEC-UX-036 — v6 becomes the single canonical production site at repository root
 on:
