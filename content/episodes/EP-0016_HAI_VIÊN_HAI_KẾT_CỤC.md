@@ -3,7 +3,7 @@
 
 **Năm 199, một người họ Viên lấy được vùng đất của đối thủ lớn nhất miền bắc. Người họ Viên kia lại không còn đủ sức giữ chính cơ nghiệp mình từng dựng.**
 
-Viên Thiệu và Viên Thuật cùng xuất thân từ gia tộc có nhiều đời làm quan lớn, nhưng từ những tập đầu đã đứng ở hai mạng lưới đối địch. Thuật tự xưng thiên tử năm 197; Thiệu vẫn mở rộng lực lượng dưới danh nghĩa nhà Hán. Cùng một gia thế, cùng một thời loạn, nhưng hai người đã chọn hai con đường. Đến năm 199, hãy nhìn xem cái họ Viên còn đem lại được gì cho mỗi người.
+Viên Thiệu và Viên Thuật cùng xuất thân từ gia tộc có nhiều đời làm quan lớn, nhưng từ những tập đầu đã đứng ở hai mạng lưới đối địch. Thuật tự xưng thiên tử năm 197; Thiệu vẫn mở rộng lực lượng dưới danh nghĩa nhà Hán. Cùng một gia thế, nhưng đến năm 199, một người đang có thêm đất để chia cho con cháu, người kia sắp phải đi tìm chỗ nương thân.
 
 ## Miền bắc: căn cứ cuối cùng của Công Tôn Toản
 
@@ -49,7 +49,7 @@ Trong lúc Viên Thiệu có thêm đất để giao cho con cháu, người h�
 
 Thuật gửi lời muốn chuyển đế hiệu cho Viên Thiệu. Viên Đàm được sai đón ông. Nhớ năm 197, Viên Thuật tự đặt mình lên trên các bề tôi nhà Hán. Hai năm sau, chính ông muốn chuyển cái đế hiệu ấy cho người họ hàng từng đứng ở phía đối địch. Từ chỗ muốn người khác công nhận mình là thiên tử, ông nay cần người khác tiếp nhận mình.
 
-Tào Tháo phái Lưu Bị cùng Chu Linh và Lộ Chiêu chặn đường Thuật. Lưu Bị đang ở dưới sự bảo trợ của Tào sau khi Hạ Bì thất thủ. Nhiệm vụ ấy đưa ông ra khỏi Hứa, nhưng chưa kể cuộc thay đổi phe của Lưu ở tập này.
+Tào Tháo phái Lưu Bị cùng Chu Linh và Lộ Chiêu chặn đường Thuật. Lưu Bị đang ở dưới sự bảo trợ của Tào sau khi Hạ Bì thất thủ. Nhiệm vụ ấy đưa Lưu Bị ra khỏi Hứa, về phía vùng đất ông từng cai quản.
 
 Viên Thuật không đến được chỗ Viên Thiệu. Ông chết vào tháng sáu tại Giang Đình, theo tuyến biên niên.
 
@@ -65,7 +65,7 @@ Viên Thuật không đến được chỗ Viên Thiệu. Ông chết vào thán
 
 Từ Cầu, người từng làm quan nhà Hán và tham gia dẹp Khăn Vàng, được triệu làm Đình úy — quan coi việc tư pháp — sau khi triều đình dời đô. Nhưng ông bị Viên Thuật giữ và không chịu nhận chức thượng công mà Thuật trao.
 
-Hậu Hán thư ghi sau khi Thuật chết, Từ Cầu lấy được ngọc tỷ mà Thuật chiếm và đưa về triều đình. Chiếc ấn trở lại triều đình, còn người từng giữ nó đã chết. Câu chuyện ngọc tỷ từ những tập trước có thêm một mắt xích được sử ghi, dù hành trình đầy đủ của nó vẫn chưa thể xác nhận.
+Hậu Hán thư ghi sau khi Thuật chết, Từ Cầu lấy được ngọc tỷ mà Thuật chiếm và đưa về triều đình. Viên Thuật đã chết. Chiếc ấn mà ông từng nắm giữ lại về với triều đình nhà Hán. Đó là một mắt xích được sử ghi trong câu chuyện ngọc tỷ từ những tập trước, dù toàn bộ hành trình của nó vẫn chưa thể xác nhận.
 
 [Sử liệu khác] EVD-B04-144 — 《後漢書》[卷48〈徐璆傳〉](https://zh.wikisource.org/wiki/後漢書/卷48).
 
