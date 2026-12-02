@@ -71,9 +71,7 @@ Cùng lúc Tào Tháo đưa triều đình về Hứa và Lưu Bị phải quay 
 
 ### Tiếp theo — Người bảo trợ muốn làm hoàng đế
 
-Tôn Sách chưa xưng vương, chưa có nước Ngô. Ông vẫn đang hoạt động trong một thế giới mà danh nghĩa nhà Hán còn giá trị. Nhưng chính người từng giao quân cho ông sắp làm một việc có thể thay đổi quan hệ ấy.
-
-Năm 197, Viên Thuật sẽ tự xưng thiên tử. Tôn Sách từng nhận quân từ Thuật, nhưng vẫn mang danh nghĩa nhà Hán. Khi hai mối quan hệ ấy không còn đứng chung được nữa, ông sẽ chọn bên nào?
+Tôn Sách từng nhận quân từ Viên Thuật, nhưng vẫn mang danh nghĩa nhà Hán. Năm 197, người bảo trợ ấy sẽ đòi một danh hiệu mà nhà Hán không thể trao cho ông. Khi hai mối quan hệ không còn đứng chung được nữa, Tôn Sách sẽ chọn bên nào?
 
 ---
 
