@@ -21,8 +21,6 @@ Tháng giêng năm 197, Tào đến Uyển. Trương Tú đầu hàng. Tưởng 
 
 Nhưng có một người phụ nữ trong gia đình Trương Tú mà Tào Tháo nạp: vợ của Trương Tế, người chú vừa chết và để lại đạo quân ấy. Trương Tú truyện ghi Tú bất bình vì việc này. Câu chuyện không dừng ở chuyện gia đình: Tào định giết Tú, kế bị lộ.
 
-Vũ Đế kỷ ghi sự đầu hàng rồi phản lại; Trương Tú truyện cho thấy vì sao quan hệ giữa hai người đã rạn đến mức ấy. Một đạo quân vừa chịu hàng lại trở thành đối thủ.
-
 Người phụ nữ này là vợ Trương Tế, tức vợ của người chú đã chết, không phải vợ Trương Tú. Sử không cho tên riêng của bà, cũng không ghi lời bà nói, ý muốn hay việc bà tham gia âm mưu. Việc của những người có quyền lực dẫn đến hậu quả cho cả người không có tiếng nói trong đoạn sử.
 
 **Trương Tú quay lại chống Tào sau khi đã đầu hàng.**
@@ -39,9 +37,9 @@ Trong cuộc thất bại, Tào bị thương. Con trai Tào Ngang và cháu Tà
 
 Ở Bộc Dương, chúng ta đã gặp Điển Vi, người từng chiến đấu giúp Tào và được dùng làm hộ vệ. Tiểu truyện Điển Vi ghi ông tử trận trong biến cố ở Uyển khi bảo vệ chủ. Tào sau đó tìm thi thể và thương tiếc ông.
 
-Điển Vi từng giúp Tào vượt qua hiểm cảnh ở Bộc Dương. Lần này, người được bảo vệ sống sót, còn người bảo vệ không trở về. Cái giá của Uyển không thể chỉ tính bằng địa bàn mất hay lấy lại được.
+Lần này, người được bảo vệ sống sót, còn người bảo vệ không trở về.
 
-Nhưng câu chuyện đau nhất của Uyển chưa kết thúc ở chiến trường. Tào Tháo còn phải trở về với một gia đình đã mất con. Ngụy lược trong Bùi chú kể Đinh phu nhân, người nuôi Tào Ngang sau khi mẹ ruột ông chết, trách Tào vì cái chết của Ngang. Bà được đưa về nhà rồi không chịu trở lại. Chính văn ghi Biện thị làm kế thất đầu thời Kiến An; không lấy một mốc ngày cụ thể ngoài những gì sách ghi.
+Nhưng hậu quả của Uyển chưa kết thúc ở chiến trường. Tào Tháo còn phải trở về với một gia đình đã mất con. Ngụy lược trong Bùi chú kể Đinh phu nhân, người nuôi Tào Ngang sau khi mẹ ruột ông chết, trách Tào vì cái chết của Ngang. Bà được đưa về nhà rồi không chịu trở lại. Chính văn ghi Biện thị làm kế thất đầu thời Kiến An; không lấy một mốc ngày cụ thể ngoài những gì sách ghi.
 
 **Tào Ngang, Tào An Dân và Điển Vi không trở về từ Uyển.** Ba người có vai trò khác nhau; không biến sự hy sinh của họ thành cùng một câu chuyện văn học.
 
@@ -65,7 +63,7 @@ Cuối năm 197, Tào trở lại phía nam, đánh Hồ Dương, bắt Đặng 
 
 Năm 198, Tào vây Trương Tú ở Nhương. Lưu Biểu gửi quân cứu Tú. Vũ Đế kỷ ghi Tào thắng ở An Chúng rồi trở về Hứa. Hiến đế xuân thu trong Bùi chú gắn việc rút quân với đề nghị của Điền Phong ở phe Viên Thiệu nhằm đánh Hứa. Không khẳng định đây là nguyên nhân duy nhất.
 
-Giả Hủ truyện kể hai lần ông đưa ra lời khuyên truy kích trái ngược nhau, với kết quả thay đổi theo tình thế. Điều đáng chú ý không phải ông có một phép đoán trước tương lai, mà là lời khuyên trong bản truyện dựa vào hoàn cảnh của lực lượng đối phương lúc ấy. Không tự định ngày, điểm giao chiến hay trình tự chính xác của giai thoại vào các mốc trong bản kỷ.
+Giả Hủ truyện kể một nghịch lý: có lần ông can Trương Tú truy kích, Tú không nghe và thua; sau đó ông lại khuyên truy kích, Tú nghe và thắng. Cùng một đối thủ, cùng một việc đuổi theo, nhưng tình thế đã đổi. Bản truyện giải thích hai lời khuyên dựa trên sự thay đổi ấy, chứ không phải khả năng tiên tri. Không tự định ngày, điểm giao chiến hay trình tự chính xác của giai thoại vào các mốc trong bản kỷ.
 
 **Đến năm 198, Trương Tú vẫn còn lực lượng riêng và vẫn liên kết với Lưu Biểu.**
 
