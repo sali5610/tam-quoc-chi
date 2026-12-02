@@ -61,7 +61,7 @@ Lữ Bố lại có Trần Khuê bên cạnh. Lần trước, ông này giúp L�
 
 ## Có đế hiệu, nhưng còn nuôi được bộ máy không?
 
-Hậu Hán thư ghi năm ấy Giang Hoài đói kém, Viên Thuật giết Trần vương Lưu Sủng. Tháng chín, Vũ Đế kỷ kể Thuật xâm phạm Trần, Tào Tháo đem quân đánh, Thuật chạy qua Hoài Hà. Một số tướng của Thuật bị xử tử. Đầu năm, Thuật lập thêm một triều đình. Đến tháng chín, người từng được ông cấp quân đã tuyệt giao, nhà thông gia hụt đã đánh bại liên minh của ông, còn bản thân ông phải chạy qua Hoài Hà.
+Hậu Hán thư ghi năm ấy Giang Hoài đói kém, Viên Thuật giết Trần vương Lưu Sủng. Tháng chín, Vũ Đế kỷ kể Thuật xâm phạm Trần, Tào Tháo đem quân đánh, Thuật chạy qua Hoài Hà. Một số tướng của Thuật bị xử tử. Đầu năm, Thuật lập thêm một triều đình. Trong năm ấy, người từng được ông cấp quân tuyệt giao, nhà thông gia hụt đánh bại liên minh của ông, còn bản thân ông phải chạy qua Hoài Hà.
 
 [Châm biếm của biên tập] Thăng chức cho chính mình thì dễ, giữ cho người khác chịu làm việc dưới chức ấy mới khó.
 
