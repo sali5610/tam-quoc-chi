@@ -80,3 +80,5 @@ Existing B04 payoff statuses remain valid. No new historical event is introduced
 | EP15 Trương Liêu / Tang Bá enter Cao's network | Future roles to be researched at their chronological beats | EVD-B04-037,114,131,137 | OPEN |
 
 Editorial recovery checked openings and endings of EP01–18, plus the changed prose of EP07,09–18 against the prior revision. Preserved historical source and literary comparison layers. Do not interpret parallel timelines as exact simultaneity. Runtime QA and PO acceptance are separate.
+
+Integration follow-up: EP01–18 Wiki context anchors (95 records) and scene-gate text anchors (59 records) rechecked against `9c4caac`; no missing or ambiguous paragraph gates. The ten stale context anchors were repaired in `e055ed5`; context kind/person/episode and spoiler rules remain unchanged. Full validator/build and browser CI remain separate gates.
