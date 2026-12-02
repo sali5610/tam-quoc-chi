@@ -59,7 +59,7 @@ Lữ Bố lại mất địa bàn. Nơi ông tìm đến lần này là Từ Ch�
 
 ## Trường An: một triều đình bị chia đôi
 
-Quay về đầu năm 195, trước khi Tào Tháo hoàn tất việc lấy lại Duyện Châu.
+Trong lúc Tào Tháo còn phải giành lại căn cứ ở Duyện Châu, chính triều đình cũng sắp mất nơi đặt bộ máy của mình. Quay về đầu năm 195, tại Trường An.
 
 Nhớ nhóm thuộc tướng cũ của Đổng Trác chiếm kinh thành ở tập 6? Lý Giác, Quách Dĩ, Phàn Trù và Trương Tế đã có chức tướng, cùng tồn tại bên cạnh triều đình. Nhưng cùng hưởng lợi từ một biến cố không bảo đảm họ có thể cùng nắm quyền mãi.
 
@@ -105,6 +105,8 @@ Phục hoàng hậu cũng đi cùng triều đình trong cảnh nguy hiểm; H�
 
 ## Cơ hội trước mắt những người có quân
 
+Thiên tử cần nơi nương náu. Nhưng những người có đủ nguồn lực để đón vua lại phải cân nhắc một câu hỏi chính trị: có nên đưa cả triều đình về địa bàn của mình không?
+
 Cư Thụ, mưu sĩ của Viên Thiệu, đề nghị đón thiên tử. Theo Tư trị thông giám, ông coi việc ấy vừa đúng nghĩa vừa hợp thời thế. Thuần Vu Quỳnh và Quách Đồ phản đối trong cách kể đó; Viên Thiệu không theo lời đề nghị của Cư Thụ.
 
 > [Sử liệu mâu thuẫn] Chính văn Viên Thiệu truyện lại ghi chính Quách Đồ từng khuyên đón thiên tử về Nghiệp sau một chuyến đi Hà Đông, trong khi Bùi chú dẫn Hiến đế truyện ghi Quách Đồ và Thuần Vu Quỳnh phản đối Cư Thụ. Không lấy một dị bản để biến Quách Đồ thành người nhất quán chống hoặc ủng hộ việc đón vua, và không đóng đinh năm của lời khuyên trong chính văn khi nguồn chưa xác định rõ.
@@ -113,7 +115,7 @@ Viên Thiệu đã được triều đình bổ Hữu tướng quân vào tháng
 
 [Sử liệu khác] EVD-B03-049,051,072 — 《資治通鑑》[卷61](https://zh.wikisource.org/wiki/資治通鑑/卷061), 《後漢書》[卷9](https://zh.wikisource.org/wiki/後漢書/卷9). [Chính sử]/[Bùi chú] EVD-B03-073 — 《三國志》[卷6〈袁紹傳〉](https://zh.wikisource.org/wiki/三國志/卷06).
 
-Trong một tuyến khác của năm 195, Tào Tháo đã lấy lại phần lớn Duyện Châu. **Tháng mười, thiên tử chính thức bổ Tào Tháo làm Duyện Châu mục.** Hãy đối chiếu với tập 7: năm 192 là Bảo Tín và quan lại địa phương đón ông về; năm 195 mới có mốc bổ nhiệm từ hoàng đế mà Vũ Đế kỷ ghi. Hai chuyện không phải một lần nhận chức.
+Trong khi chuyện đón vua còn gây tranh luận ở phe Viên Thiệu, Tào Tháo đã lấy lại phần lớn Duyện Châu trong năm 195. Ông sắp nhận được một thứ mà lời mời của quan lại địa phương ba năm trước chưa đem lại. **Tháng mười, thiên tử chính thức bổ Tào Tháo làm Duyện Châu mục.** Hãy đối chiếu với tập 7: năm 192 là Bảo Tín và quan lại địa phương đón ông về; năm 195 mới có mốc bổ nhiệm từ hoàng đế mà Vũ Đế kỷ ghi. Hai chuyện không phải một lần nhận chức.
 
 Tháng chạp, Ung Khâu thất thủ, Trương Siêu chết. Trương Mạc tìm sự cứu viện của Viên Thuật nhưng bị chính người của mình giết trước khi đến nơi. Người từng được Tào Tháo gửi gắm gia đình đã kết thúc con đường của mình sau cuộc nổi dậy. Bùi chú có lời kể về việc Trương Mạc khuyên Viên Thuật không nên có tham vọng xưng đế, nhưng chính chú giả nêu vấn đề về sự phù hợp của nguồn; không dùng lời đó như phát ngôn chắc chắn năm 195.
 
