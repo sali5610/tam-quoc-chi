@@ -83,7 +83,7 @@ Trương Hoành đã được Sách sai đem biểu đến Hứa năm 199 và �
 
 ### Tiếp theo — Hai thế lực ở miền bắc
 
-Từ tập 5, nhà họ Tôn đã một lần mất người đứng đầu. Tôn Sách phải dựa vào những mối quan hệ và lực lượng còn lại để dựng cơ nghiệp mới. Đến tập 18, nhà họ Tôn lại mất người đứng đầu, nhưng lần này Tôn Quyền nhận được cả một bộ máy mà anh mình đã gây dựng. Giữ được bộ máy ấy hay không mới là thử thách tiếp theo. Đông Ngô vẫn chưa ra đời.
+Từ tập 5, nhà họ Tôn đã một lần mất người đứng đầu: Tôn Kiên. Tôn Sách phải dựa vào những mối quan hệ và lực lượng còn lại để dựng cơ nghiệp mới. Đến tập 18, nhà họ Tôn lại mất người đứng đầu, nhưng lần này Tôn Quyền nhận được cả một bộ máy mà anh mình đã gây dựng. Giữ được bộ máy ấy hay không mới là thử thách tiếp theo. Đông Ngô vẫn chưa ra đời.
 
 Ở Hứa, Tào Tháo đã có triều đình nhà Hán và nguồn lực riêng. Lưu Bị lại nương nhờ Viên Thiệu, Quan Vũ ở phía Tào. Viên Thiệu sau khi lấy Dịch Kinh có một thế lực lớn ở miền bắc. Tháng chín năm trước, Tào đã chuẩn bị ở Quan Độ.
 
