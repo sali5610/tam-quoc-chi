@@ -33,7 +33,7 @@ Cuộc tiến công tiếp tục hướng đến Hoàng Tổ tại Sa Tiện; Tr
 
 Ở Dự Chương, Hoa Hâm là người đang giữ chức thái thú. Ngu Phiên, người từng làm việc cho Vương Lãng ở Cối Kê, khuyên Hoa Hâm nhường địa bàn. Tư trị thông giám kể Hoa Hâm ra đón Tôn Sách. Tôn Sách chia Lư Lăng, giao Tôn Bí làm Dự Chương thái thú và Tôn Phụ làm Lư Lăng thái thú.
 
-Nhớ Tôn Bí ở tập 13 từng từ chối chức của Viên Thuật và trở về Giang Nam. Tôn Phụ là người cùng họ Tôn từng giữ Lịch Dương chống Thuật. Từ một người phải xin quân của Viên Thuật, Sách nay đã có thể giao cả quận cho người của mình cai quản. Cơ nghiệp không còn chỉ là một đội quân đi theo Tôn Sách.
+Nhớ Tôn Bí ở tập 13 từng từ chối chức của Viên Thuật và trở về Giang Nam. Tôn Phụ là người cùng họ Tôn từng giữ Lịch Dương chống Thuật. Từ một người phải xin quân của Viên Thuật, Sách nay đã có thể giao cả quận cho người của mình cai quản. Nhưng nếu một ngày Tôn Sách không còn, những người đang giữ các quận ấy sẽ nghe lệnh ai?
 
 **Dự Chương và Lư Lăng được tổ chức lại trong mạng lưới của Tôn Sách.**
 
@@ -69,7 +69,7 @@ Trước khi mất, theo Tôn Sách truyện, Sách giao ấn cho Tôn Quyền v
 
 > [Chính sử] “Cất nhắc người hiền, dùng người có năng lực, để ai nấy hết lòng giữ Giang Đông, ta không bằng em.”
 
-Người anh đã dành những năm cuối đời để mở rộng cơ nghiệp. Việc người em phải làm lại khác: giữ cho những người đã theo anh mình tiếp tục làm việc cùng nhau. Lời trăn trối trong bản truyện đặt chính sự khác biệt ấy vào trung tâm cuộc chuyển giao, chứ chưa bảo đảm kết quả.
+Tôn Quyền nhận được chiếc ấn. Còn sự phục tùng của những người từng theo anh mình thì không thể chỉ truyền lại bằng một chiếc ấn. Ai sẽ đứng ra giúp ông?
 
 Trương Chiêu tập hợp quan lại phụ tá Quyền, thúc ông tiếp quản, báo với triều đình và các thành thuộc quyền. Chu Du đem quân về chịu tang và cùng Trương Chiêu quản công việc chung; Trình Phổ cũng tham gia phụ tá. Ngô phu nhân, mẹ của hai anh em, được tiểu truyện ghi có đóng góp trong việc quân quốc khi Quyền mới tiếp quản. Không tự gán tên riêng hay chức chỉ huy quân cho bà.
 
@@ -87,7 +87,7 @@ Từ tập 5, nhà họ Tôn đã một lần mất người đứng đầu. Tô
 
 Ở Hứa, Tào Tháo đã có triều đình nhà Hán và nguồn lực riêng. Lưu Bị lại nương nhờ Viên Thiệu, Quan Vũ ở phía Tào. Viên Thiệu sau khi lấy Dịch Kinh có một thế lực lớn ở miền bắc. Tháng chín năm trước, Tào đã chuẩn bị ở Quan Độ.
 
-Tập sau quay lại tuyến miền bắc mùa xuân năm 200, song song với biến cố Giang Đông vừa kể. Cuộc đối đầu ấy chưa được giải quyết; cũng chưa có ba nước chính thức. Thiên hạ vẫn đang sống trong phần cuối của nhà Hán.
+Tập sau quay lại miền bắc mùa xuân năm 200, song song với biến cố Giang Đông. Một bên là người nắm triều đình, một bên là người có thế lực trên bốn châu. Cả hai vẫn đang tranh quyền trong thiên hạ nhà Hán.
 
 ---
 
