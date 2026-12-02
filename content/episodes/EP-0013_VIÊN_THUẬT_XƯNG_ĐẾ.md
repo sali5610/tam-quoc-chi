@@ -9,7 +9,7 @@ Viên Thuật vốn xuất thân từ gia tộc Viên có nhiều đời giữ c
 
 Cuối năm 195, khi thiên tử còn đang chạy loạn, Viên Thuật đã bàn chuyện đế hiệu. Diêm Tượng, chủ bạ của ông, tức người làm việc văn thư và tham mưu trong bộ máy, viện chuyện Chu Văn Vương có thế lực lớn mà vẫn giữ phận bề tôi nhà Thương để can ngăn.
 
-Lời can ấy xảy ra trước việc xưng đế, không phải một màn tranh cãi mới năm 197. Nó giúp thấy ngay từ đầu rằng có quân, có đất, có gia thế không đồng nghĩa có sự thừa nhận của những người đang sống dưới danh nghĩa nhà Hán.
+Diêm Tượng đang nhắc chủ mình về một ranh giới: mạnh đến đâu vẫn có thể là bề tôi. Vượt qua ranh giới ấy, Viên Thuật không chỉ cần quân đội mà còn cần người chịu công nhận mình là vua. Lời can từ năm 195 ấy sẽ được thử bằng chính những lựa chọn của thuộc hạ hai năm sau.
 
 Hai năm sau, Viên Thuật dùng lời sấm của Trương Quýnh ở Hà Nội làm căn cứ cho việc xưng đế, theo chính văn Viên Thuật truyện. Hậu Hán thư ghi mốc mùa xuân năm 197. Ông thiết lập các chức công khanh, đổi cách tổ chức ở Hoài Nam và thực hiện nghi lễ dành cho thiên tử.
 
@@ -23,7 +23,7 @@ Hai năm sau, Viên Thuật dùng lời sấm của Trương Quýnh ở Hà Nộ
 
 ## Người được cấp quân không muốn nhận hoàng đế mới
 
-Tôn Sách vừa dựng được một mạng lưới quận huyện ở Giang Đông. Viên Thuật từng cấp quân cho ông, nhưng việc tự xưng thiên tử làm thay đổi bản chất của quan hệ ấy.
+Nhớ câu hỏi cuối tập trước không? Quân do Viên Thuật cấp, nhưng đất đai lại do Tôn Sách và người của mình cai quản. Bây giờ người bảo trợ tự xưng hoàng đế. Tôn Sách không còn chỉ phải chọn một cấp trên; ông phải chọn có thừa nhận một triều đình mới hay không.
 
 Tôn Sách gửi thư trách Thuật và cắt quan hệ. Ngô lục trong chú dẫn có dị bản về người soạn thư: Trương Hoành hoặc Trương Chiêu, Bùi Tùng Chi thiên về Trương Hoành. Điều chắc hơn là hành động tuyệt giao được chính văn ghi. Tôn Sách còn cống về triều đình nhà Hán.
 
@@ -35,7 +35,7 @@ Ngô Cảnh, cậu của Sách, bỏ chức ở Quảng Lăng khi Sách tuyệt 
 
 ## Hôn lễ chưa tới nơi đã bị hủy
 
-Ở Từ Châu, Viên Thuật có một phương án kết thân với Lữ Bố: cho con trai mình cưới con gái Lữ. Người đi thực hiện việc này là Hàn Dận, sứ giả của Thuật. Nhưng chính lúc Thuật đã xưng đế, một hôn ước như vậy có thể bị đọc như sự lựa chọn phe chính trị.
+Ở Từ Châu, một đám cưới có thể giúp Viên Thuật tìm được đồng minh mà ông đang cần: cho con trai mình cưới con gái Lữ Bố. Người đi thực hiện việc này là Hàn Dận, sứ giả của Thuật. Nhưng chính lúc Thuật đã xưng đế, một hôn ước như vậy có thể bị đọc như sự lựa chọn phe chính trị.
 
 Trần Khuê, người Hạ Bì đang giữ chức Bái tướng, khuyên Lữ Bố không theo Thuật. Ông từng từ chối lời mời của Thuật dù một người con là Trần Ứng bị giữ. Lữ nghe lời, cho đón con gái mình trở về khi nàng đã lên đường, cắt hôn ước và gửi Hàn Dận đến Hứa. Hàn Dận bị xử tử.
 
@@ -61,7 +61,7 @@ Trần Khuê đề xuất tách họ khỏi Thuật. Hàn Xiêm và Dương Ph�
 
 ## Có đế hiệu, nhưng còn nuôi được bộ máy không?
 
-Hậu Hán thư ghi năm ấy Giang Hoài đói kém, Viên Thuật giết Trần vương Lưu Sủng. Tháng chín, Vũ Đế kỷ kể Thuật xâm phạm Trần, Tào Tháo đem quân đánh, Thuật chạy qua Hoài Hà. Một số tướng của Thuật bị xử tử. Tình thế của người vừa tự xưng thiên tử ngày càng khó khăn.
+Hậu Hán thư ghi năm ấy Giang Hoài đói kém, Viên Thuật giết Trần vương Lưu Sủng. Tháng chín, Vũ Đế kỷ kể Thuật xâm phạm Trần, Tào Tháo đem quân đánh, Thuật chạy qua Hoài Hà. Một số tướng của Thuật bị xử tử. Nhìn lại đầu tập: Viên Thuật có thêm đế hiệu, nhưng đến đây đã mất sự hậu thuẫn của Tôn Sách, mất hôn ước với Lữ Bố, lại chịu thất bại quân sự giữa nạn đói. [Châm biếm của biên tập] Thăng chức cho chính mình thì dễ, giữ cho người khác chịu làm việc dưới chức ấy mới khó.
 
 > [Đối chiếu] Hồi 17 Diễn nghĩa kể Tào Tháo mượn đầu viên quản lương tên Vương Hậu để trấn an quân. Bùi chú Vũ Đế kỷ dẫn Tào Man truyện có tích tương tự về một viên quản lương không tên. Không xác định chắc tích chú dẫn diễn ra trong chiến dịch năm 197, cũng không lấy tên trong tiểu thuyết điền vào nguồn lịch sử.
 
