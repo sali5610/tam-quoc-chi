@@ -5,8 +5,6 @@
 
 Nhớ cuối tập 8, Đào Khiêm mất, quan lại địa phương mời Lưu Bị tiếp quản Từ Châu. Cuối tập 9, Lữ Bố thua Tào Tháo ở Duyện Châu rồi tới nương nhờ Lưu Bị. Hai biến cố ấy gặp nhau tại Hạ Bì, một trung tâm quan trọng của Từ Châu. Không phải hai người đã kết nghĩa anh em và cũng không có một nhà nước Thục hay Ngụy nào lúc này.
 
-Lưu Bị từng có một bước tiến mà ông phải mất nhiều năm mới đạt được: được mời tiếp quản Từ Châu. Lữ Bố thì vừa mất chỗ đứng ở Duyện Châu. Một người có đất, một người cần đất. Hai hoàn cảnh ấy gặp nhau, và chẳng bao lâu sau vị trí của họ đảo ngược.
-
 ## Chủ nhà đi vắng
 
 Điều đáng sợ là Lưu Bị không chỉ có một đối thủ ở ngoài. Ngay trong bộ máy ông vừa tiếp quản đã có những nhóm người không cùng xuất thân, không cùng quan hệ với chủ mới. Cuộc chiến với Viên Thuật khiến vấn đề ấy trở nên đặc biệt nguy hiểm.
@@ -25,8 +23,6 @@ Chính văn Tiên chủ truyện nói Tào Báo phản và bí mật đón Lữ 
 
 ## Tài sản của một nhà cứu cả một lực lượng
 
-Mi Trúc không chỉ xuất hiện lúc Lưu Bị được mời làm chủ một châu. Ông còn xuất hiện khi cái chức ấy chẳng giúp Lưu Bị nuôi nổi lực lượng của mình. Đó mới là lúc giá trị của một người hậu thuẫn hiện ra rõ nhất.
-
 Lưu Bị thất bại trong diễn biến quanh Quảng Lăng, phải đến Hải Tây trong cảnh thiếu thốn. Ông không chỉ mất địa bàn mà còn phải tìm cách giữ nhóm người đi theo mình.
 
 Lúc ấy My Trúc (cũng gọi Mi Trúc), người từng góp phần mời Lưu Bị tiếp quản Từ Châu, lại xuất hiện. Mi Trúc vốn xuất thân từ nhà giàu và có kinh nghiệm trong bộ máy của Đào Khiêm. Tiểu truyện chép ông đem vàng bạc, tiền của và nô khách giúp quân, đồng thời gả em gái cho Lưu Bị. Con số hai nghìn nô khách trong nguồn không đồng nghĩa hai nghìn lính chiến đấu đã được huấn luyện.
@@ -35,15 +31,15 @@ Lúc ấy My Trúc (cũng gọi Mi Trúc), người từng góp phần mời Lư
 
 Lưu Bị phải cầu hòa với Lữ Bố. Tiên chủ truyện ghi Lữ trả lại vợ con ông, rồi Lưu về Tiểu Bái. Cũng trong mạch năm 196, Lưu được bổ Trấn Đông tướng quân, phong Nghi Thành đình hầu. Có tước của nhà Hán, có gia đình trở về, nhưng căn cứ lớn thì vẫn nằm trong tay người khách cũ.
 
-[Chính sử] EVD-B04-161 — 《三國志》[卷32〈先主傳〉](https://zh.wikisource.org/wiki/三國志/卷32). Nơi ấy đã từng là căn cứ của Lưu Bị trước khi được nhận cả Từ Châu. Lưu trở lại một địa bàn nhỏ hơn, còn quyền quyết định ở Hạ Bì nằm bên phía người khách cũ.
+[Chính sử] EVD-B04-161 — 《三國志》[卷32〈先主傳〉](https://zh.wikisource.org/wiki/三國志/卷32). Tiểu Bái từng là căn cứ của Lưu Bị trước khi ông nhận Từ Châu. Sau hai năm, ông lại trở về điểm xuất phát ấy.
 
 [Chính sử] EVD-B04-115 — 《三國志》[卷38〈麋竺傳〉](https://zh.wikisource.org/wiki/三國志/卷38). [Sử liệu khác] EVD-B04-014 — 《資治通鑑》[卷62](https://zh.wikisource.org/wiki/資治通鑑/卷062).
 
 ## Cứu người mình vừa cướp đất
 
-Khoan, người Lưu Bị cầu cứu lần này lại chính là người đã chiếm Hạ Bì của ông. Nghe vô lý nếu chỉ nhìn vào ân oán cá nhân. Nhưng thử nhìn từ phía Lữ Bố: một đối thủ bị loại bỏ có thể khiến đối thủ còn lại mạnh lên.
-
 Viên Thuật không dừng lại. Kỷ Linh, tướng dưới quyền Thuật, được sai đem quân đánh Lưu Bị. Lưu cầu viện Lữ Bố.
+
+Khoan. Chính người vừa lấy Hạ Bì của ông? Vì sao Lữ Bố lại chịu cứu người mình vừa đánh?
 
 Nếu chỉ nhìn vào chuyện mất Hạ Bì, hai người đáng lẽ phải là đối thủ. Nhưng Lữ Bố có một bài toán khác: nếu Viên Thuật đánh bại Lưu Bị, Thuật có thể liên kết với các lực lượng vùng Thái Sơn và gây sức ép lên chính Lữ.
 
