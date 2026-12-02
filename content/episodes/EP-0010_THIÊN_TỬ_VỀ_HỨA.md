@@ -5,7 +5,11 @@
 
 Ở tập trước, Hán Hiến Đế tới An Ấp, sau khi triều đình chạy khỏi Trường An và vượt Hoàng Hà. Tào Tháo vừa lấy lại Duyện Châu; Viên Thiệu có thế lực lớn ở phía bắc. Lúc này, câu hỏi không phải ai có thể tự xưng vua trước, mà là ai có thể đưa vị vua đang tồn tại trở lại một nơi đủ sức vận hành triều đình.
 
+Nhà Hán vẫn có hoàng đế. Vẫn có quan lại, vẫn có lễ tế trời. Nhưng ai sẽ lo cho cả bộ máy ấy một bữa ăn? Đến năm 196, câu hỏi tưởng nhỏ nhặt này lại có sức nặng chính trị không kém chuyện ai được phong tướng.
+
 ## Về kinh đô mà chưa có kinh đô
+
+Hãy nhớ cảnh Đổng Trác phá Lạc Dương ở tập 4. Sáu năm sau, hậu quả vẫn còn đó. Trở về nhà không có nghĩa là còn nhà để ở. Người được cả thiên hạ gọi là thiên tử vẫn phải trông vào lương thực của những người có quân.
 
 Tháng giêng âm lịch, tại An Ấp, Hiến Đế làm lễ tế trời và đổi niên hiệu thành Kiến An. Một triều đại vẫn giữ được nghi lễ, nhưng chưa giải quyết được chuyện sống chung giữa các lực lượng cầm quân. Tháng hai, Hàn Xiêm đánh Đổng Thừa; những người từng góp sức hộ tống vua năm trước lại xung đột với nhau.
 
@@ -19,6 +23,8 @@ Trương Dương, người đã cung ứng cho triều đình ở An Ấp, muố
 
 ## Hai phe từng có cùng một cơ hội
 
+Cùng một cơ hội, hai cách lựa chọn. Viên Thiệu có thế lực lớn ở miền bắc, nhưng không đón vua. Tào Tháo thì đã bắt đầu tìm cách đưa triều đình về phía mình. Điều đáng theo dõi không phải ai nghĩ ra ý tưởng trước, mà là ai biến nó thành quyền lực thật.
+
 Tào Tháo muốn đón thiên tử. Tuân Úc và Trình Dục khuyên ông làm việc này; Tào Hồng được cử đi trước nhưng bị ngăn. Đưa vua về không đơn giản là gửi một lời mời, bởi đoàn triều đình còn nằm giữa các nhóm quân sự có lợi ích khác nhau.
 
 Ở phía Viên Thiệu, nhớ cuộc tranh luận cuối tập 9? Cư Thụ đề xuất đưa vua về; Viên Thiệu không theo phương án ấy. Nhưng chuyện Quách Đồ đứng bên nào không được các sách kể giống nhau.
@@ -30,6 +36,8 @@ Tào không phải người đầu tiên nghĩ đến sức mạnh của danh ng
 [Chính sử] EVD-B04-004,079 — 《三國志》[卷1](https://zh.wikisource.org/wiki/三國志/卷01), [卷6〈袁紹傳〉](https://zh.wikisource.org/wiki/三國志/卷06). [Bùi chú] EVD-B04-080 — quyển 6 dẫn 《獻帝傳》.
 
 ## Một địa chỉ mới, một trật tự mới
+
+Đổng Chiêu đang đề xuất một việc có hậu quả lớn hơn chuyện chuyển chỗ ở: nơi triều đình làm việc cũng sẽ là nơi các quan phải tìm đến để giải quyết chính sự. Hứa không chỉ là địa danh mới trên bản đồ.
 
 Tào đến Lạc Dương, được trao tiết việt và quyền lục thượng thư sự. Nói đơn giản, ông có thêm thẩm quyền được triều đình thừa nhận và tham gia điều hành việc của cơ quan xử lý chính sự trung ương. Nhưng kinh thành bị phá hủy, còn căn cứ của ông lại nằm ở phía đông.
 
@@ -49,6 +57,8 @@ Dương Phụng mất dần vị trí trong liên minh hộ tống. Từ Hoảng
 
 ## Có chức cao chưa chắc ai cũng chịu đứng dưới
 
+> [Châm biếm của biên tập] Nhường chức nghe có vẻ thiệt. Nhưng nếu người kia có chức cao hơn mà bộ máy vẫn ở cạnh mình, thì bảng chức danh chưa kể hết câu chuyện.
+
 Tào và Viên Thiệu lại va vào một chuyện rất thực tế: thứ bậc. Vũ Đế kỷ ghi Tào nhường chức Đại tướng quân cho Viên Thiệu, giữ chức Tư không và hành Xa kỵ tướng quân. Tư không là một chức thuộc hàng Tam công; hành Xa kỵ tướng quân nghĩa là đảm nhiệm chức vụ quân sự ấy. Hậu Hán thư ghi mốc Tư không tháng mười một, còn Viên Thiệu tự làm Đại tướng quân vào tháng ba năm sau. Không đồng nhất thời điểm đề nghị, bổ nhiệm và thực quyền.
 
 Viên Thiệu còn muốn đưa triều đình đến Quyên Thành; Tào không chấp nhận theo Viên Thiệu truyện. Một người có lực lượng miền bắc, một người ở ngay cạnh bộ máy trung ương. **Danh vị của Viên Thiệu cao không có nghĩa ông điều hành được triều đình ở Hứa.**
@@ -58,6 +68,8 @@ Cũng đừng vội kết luận vua đã được tự do. Hiến Đế kỷ gh
 [Chính sử] EVD-B04-007,079 — 《三國志》[卷1](https://zh.wikisource.org/wiki/三國志/卷01), [卷6](https://zh.wikisource.org/wiki/三國志/卷06). [Sử liệu khác] EVD-B04-010 — 《後漢書》[卷9](https://zh.wikisource.org/wiki/後漢書/卷9).
 
 ## Cứu triều đình rồi lấy gì nuôi quân?
+
+Nhớ cái đói từng khiến hai đối thủ ở Duyện Châu phải ngừng giằng co không? Đến đây, lời khuyên tích lương của Mao Giới mới thực sự được trả lại ý nghĩa. Có người đứng tên triều đình, có người làm ruộng nuôi bộ máy: thiếu một trong hai, cơ nghiệp cũng khó đứng vững.
 
 Ở tập 7, Mao Giới từng khuyên Tào phò thiên tử và tích quân lương. Tập 9 cho thấy châu chấu và đói kém đủ sức khiến cả Tào lẫn Lữ Bố phải ngừng giằng co. Năm 196, hai phần của lời khuyên ấy bắt đầu có hình hài cụ thể, nhưng không phải do một người làm tất cả.
 
