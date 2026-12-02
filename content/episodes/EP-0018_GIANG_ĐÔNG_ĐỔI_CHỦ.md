@@ -11,7 +11,7 @@ Năm 198, Chu Du rời Viên Thuật về theo Tôn Sách, được bổ Kiến 
 
 Tôn Quyền, em trai Tôn Sách, cũng bắt đầu có vai trò trong các chiến dịch. Ông chưa phải người đứng đầu Giang Đông và càng chưa phải hoàng đế Ngô. Năm 199, Quyền theo anh đánh Lưu Huân, Lư Giang thái thú, rồi theo cuộc tiến công nhằm vào Hoàng Tổ ở Giang Hạ.
 
-Lưu Huân là nơi gia đình Viên Thuật tìm đến sau khi Thuật chết. Lực lượng của Huân và địa bàn Lư Giang là một phần trong thế tranh chấp mà Tôn Sách phải xử lý khi mở rộng về phía tây.
+Nhớ gia đình Viên Thuật phải tìm chỗ nương tựa sau cái chết của ông ở tập 16? Họ tìm đến Lưu Huân. Giờ đây, chính địa bàn của Huân lại nằm trong cuộc mở rộng của Tôn Sách, người từng được Viên Thuật cấp quân. Những mối quan hệ cũ vẫn tiếp tục để lại hậu quả dù người bảo trợ đã chết.
 
 **Chu Du trở lại với Tôn Sách, còn Tôn Quyền tham gia các chiến dịch của anh.**
 
@@ -33,7 +33,7 @@ Cuộc tiến công tiếp tục hướng đến Hoàng Tổ tại Sa Tiện; Tr
 
 Ở Dự Chương, Hoa Hâm là người đang giữ chức thái thú. Ngu Phiên, người từng làm việc cho Vương Lãng ở Cối Kê, khuyên Hoa Hâm nhường địa bàn. Tư trị thông giám kể Hoa Hâm ra đón Tôn Sách. Tôn Sách chia Lư Lăng, giao Tôn Bí làm Dự Chương thái thú và Tôn Phụ làm Lư Lăng thái thú.
 
-Nhớ Tôn Bí ở tập 13 từng từ chối chức của Viên Thuật và trở về Giang Nam. Tôn Phụ là người cùng họ Tôn từng giữ Lịch Dương chống Thuật. Những chức vụ mới cho thấy Sách đã có một mạng lưới quản trị rộng hơn trước.
+Nhớ Tôn Bí ở tập 13 từng từ chối chức của Viên Thuật và trở về Giang Nam. Tôn Phụ là người cùng họ Tôn từng giữ Lịch Dương chống Thuật. Từ một người phải xin quân của Viên Thuật, Sách nay đã có thể giao cả quận cho người của mình cai quản. Cơ nghiệp không còn chỉ là một đội quân đi theo Tôn Sách.
 
 **Dự Chương và Lư Lăng được tổ chức lại trong mạng lưới của Tôn Sách.**
 
@@ -69,7 +69,7 @@ Trước khi mất, theo Tôn Sách truyện, Sách giao ấn cho Tôn Quyền v
 
 > [Chính sử] “Cất nhắc người hiền, dùng người có năng lực, để ai nấy hết lòng giữ Giang Đông, ta không bằng em.”
 
-Đây là lời trăn trối được bản truyện ghi, không phải kết luận rằng Tôn Quyền chắc chắn thành công hay một điểm số năng lực khách quan.
+Người anh đã dành những năm cuối đời để mở rộng cơ nghiệp. Việc người em phải làm lại khác: giữ cho những người đã theo anh mình tiếp tục làm việc cùng nhau. Lời trăn trối trong bản truyện đặt chính sự khác biệt ấy vào trung tâm cuộc chuyển giao, chứ chưa bảo đảm kết quả.
 
 Trương Chiêu tập hợp quan lại phụ tá Quyền, thúc ông tiếp quản, báo với triều đình và các thành thuộc quyền. Chu Du đem quân về chịu tang và cùng Trương Chiêu quản công việc chung; Trình Phổ cũng tham gia phụ tá. Ngô phu nhân, mẹ của hai anh em, được tiểu truyện ghi có đóng góp trong việc quân quốc khi Quyền mới tiếp quản. Không tự gán tên riêng hay chức chỉ huy quân cho bà.
 
@@ -83,7 +83,7 @@ Trương Hoành đã được Sách sai đem biểu đến Hứa năm 199 và �
 
 ### Tiếp theo — Hai thế lực ở miền bắc
 
-Tôn Kiên mất, Tôn Sách gây dựng lại một cơ nghiệp, rồi Tôn Quyền tiếp quản. Đó là đường nối từ tập 5 đến tập 18, nhưng vẫn chưa phải sự ra đời của Đông Ngô.
+Từ tập 5, nhà họ Tôn đã một lần mất người đứng đầu. Tôn Sách phải dựa vào những mối quan hệ và lực lượng còn lại để dựng cơ nghiệp mới. Đến tập 18, nhà họ Tôn lại mất người đứng đầu, nhưng lần này Tôn Quyền nhận được cả một bộ máy mà anh mình đã gây dựng. Giữ được bộ máy ấy hay không mới là thử thách tiếp theo. Đông Ngô vẫn chưa ra đời.
 
 Ở Hứa, Tào Tháo đã có triều đình nhà Hán và nguồn lực riêng. Lưu Bị lại nương nhờ Viên Thiệu, Quan Vũ ở phía Tào. Viên Thiệu sau khi lấy Dịch Kinh có một thế lực lớn ở miền bắc. Tháng chín năm trước, Tào đã chuẩn bị ở Quan Độ.
 
