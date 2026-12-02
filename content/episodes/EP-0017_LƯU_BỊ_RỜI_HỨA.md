@@ -15,7 +15,7 @@ Tiên chủ truyện ghi một lời nhận xét của Tào với Lưu Bị.
 
 Lưu Bị đang ăn. Tiên chủ truyện ghi ông đánh rơi đũa thìa.
 
-Điều khiến câu nói ấy đáng nhớ là hoàn cảnh của hai người: một người đang điều hành chính sự ở Hứa, người kia vừa phải nhờ chính người ấy lấy lại gia đình từ tay Lữ Bố. Vậy mà Tào lại đặt Lưu ngang hàng với mình khi bàn về anh hùng thiên hạ. Sử ghi phản ứng đánh rơi đũa thìa, không cho biết chắc Lưu nghĩ gì.
+Điều khiến câu nói ấy đáng nhớ là hoàn cảnh của hai người: một người đang điều hành chính sự ở Hứa, người kia vừa cùng Tào đánh bại Lữ Bố và lấy lại được gia đình. Vậy mà Tào lại đặt Lưu ngang hàng với mình khi bàn về anh hùng thiên hạ. Sử ghi phản ứng đánh rơi đũa thìa, không cho biết chắc Lưu nghĩ gì.
 
 > [Đối chiếu] Hoa Dương quốc chí được Bùi chú dẫn thêm tiếng sấm. Hồi 21 Diễn nghĩa đặt cả cuộc đối thoại trong cảnh thanh mai nấu rượu, có lời giải thích và các nhân vật khác xuất hiện. Câu nhận xét có chính văn; bữa rượu mơ xanh như truyện kể không được xác nhận là khung cảnh lịch sử.
 
@@ -49,7 +49,7 @@ Tháng mười một năm 199, Trương Tú đem quân hàng Tào. Ông được
 
 **Trương Tú đầu hàng lần thứ hai, lần này được Tào tiếp nhận vào mạng lưới của mình.**
 
-Vũ Đế kỷ ghi rõ mốc tháng mười một năm Kiến An thứ tư. Giả Hủ truyện đặt lời khuyên trong bối cảnh Tào và Viên Thiệu đối đầu, nhưng trận Quan Độ chưa kết thúc. Không kể như Tú chỉ đầu hàng sau khi biết kết quả trận chiến.
+Vũ Đế kỷ ghi rõ mốc tháng mười một năm Kiến An thứ tư. Giả Hủ truyện đặt lời khuyên trong bối cảnh Tào và Viên Thiệu đối đầu, nhưng trận Quan Độ chưa kết thúc. Trương Tú đã chọn phe khi cuộc đối đầu còn chưa ngã ngũ.
 
 [Chính sử] EVD-B04-044,064,077 — 《三國志》[卷1](https://zh.wikisource.org/wiki/三國志/卷01), [卷8〈張繡傳〉](https://zh.wikisource.org/wiki/三國志/卷08), [卷10〈賈詡傳〉](https://zh.wikisource.org/wiki/三國志/卷10).
 
@@ -57,7 +57,7 @@ Vũ Đế kỷ ghi rõ mốc tháng mười một năm Kiến An thứ tư. Gi�
 
 Quay lại thời Lưu Bị chưa rời Hứa. Tiên chủ truyện ghi Đổng Thừa nói mình nhận mật chiếu trong đai áo của hoàng đế để giết Tào Tháo, và Lưu Bị tham gia âm mưu. Đổng Thừa từng tham gia hộ tống vua về phía đông ở tập 9–10. Ông còn có quan hệ thông gia với Hán Hiến Đế: con gái ông là quý nhân trong cung.
 
-Nhớ ngày Tào đón vua về Hứa ở tập 10? Thiên tử có chỗ ở ổn định hơn, nhưng câu hỏi ai thực sự có quyền điều hành triều đình vẫn chưa được giải quyết. Đổng Thừa, người từng góp sức đưa vua về phía đông, giờ xuất hiện trong một âm mưu nhằm vào chính người đang nắm quyền ở Hứa.
+Năm 196, Đổng Thừa và Tào Tháo đều góp phần đưa thiên tử về một nơi ổn định hơn. Bốn năm sau, chính sự ở Hứa đã trở thành điểm xung đột giữa họ.
 
 Đầu năm 200, sự việc bị lộ. Đổng Thừa, Vương Phục và Chủng Tập bị giết theo Hiến Đế kỷ. Tiên chủ truyện ghi thêm Vương Tử Phục, Ngô Tử Lan và Chủng Tập trong nhóm; nguồn Khởi cư chú được dẫn còn nêu Ngô Thạc. Giữ cách gọi và lớp nguồn của từng danh sách, không tự gộp thành một danh sách tử hình hoàn chỉnh.
 
