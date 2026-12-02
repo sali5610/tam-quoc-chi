@@ -13,7 +13,9 @@ Tiên chủ truyện ghi một lời nhận xét của Tào với Lưu Bị.
 
 > [Chính sử] “Anh hùng trong thiên hạ ngày nay, chỉ có sứ quân và Tháo mà thôi.”
 
-Bản truyện kể Lưu Bị đang ăn, đánh rơi đũa thìa. Đó là hành động được ghi; không cần diễn tả trong đầu Lưu Bị đang tính toán bao nhiêu phương án để thoát thân.
+Lưu Bị đang ăn. Tiên chủ truyện ghi ông đánh rơi đũa thìa.
+
+Điều khiến câu nói ấy đáng nhớ là hoàn cảnh của hai người: một người đang điều hành chính sự ở Hứa, người kia vừa phải nhờ chính người ấy lấy lại gia đình từ tay Lữ Bố. Vậy mà Tào lại đặt Lưu ngang hàng với mình khi bàn về anh hùng thiên hạ. Sử ghi phản ứng đánh rơi đũa thìa, không cho biết chắc Lưu nghĩ gì.
 
 > [Đối chiếu] Hoa Dương quốc chí được Bùi chú dẫn thêm tiếng sấm. Hồi 21 Diễn nghĩa đặt cả cuộc đối thoại trong cảnh thanh mai nấu rượu, có lời giải thích và các nhân vật khác xuất hiện. Câu nhận xét có chính văn; bữa rượu mơ xanh như truyện kể không được xác nhận là khung cảnh lịch sử.
 
@@ -25,7 +27,7 @@ Bản truyện kể Lưu Bị đang ăn, đánh rơi đũa thìa. Đó là hành
 
 Tập 16 dừng ở việc Viên Thuật muốn tìm đến Viên Thiệu. Tào sai Lưu Bị dẫn Chu Linh, Lộ Chiêu đi chặn Thuật. Chu Linh từng là tướng của Viên Thiệu được cử hỗ trợ Tào đánh Đào Khiêm, rồi ở lại theo Tào. Lộ Chiêu được ghi là người cùng nhận nhiệm vụ; không tự gán thêm chức hoặc quân số cho ông.
 
-Viên Thuật chết trước khi hoàn tất việc đi về phía bắc. Lưu Bị không tiếp tục ở dưới quyền Tào. Ông giết Xa Trụ, thứ sử Từ Châu, rồi nắm địa bàn Hạ Bì và Tiểu Bái.
+Viên Thuật chết trước khi hoàn tất việc đi về phía bắc. Nhiệm vụ chặn Thuật không còn như lúc xuất phát. Nhưng Lưu Bị cũng không trở lại vị trí cũ dưới quyền Tào. Ông giết Xa Trụ, thứ sử Từ Châu, rồi nắm địa bàn Hạ Bì và Tiểu Bái.
 
 Quan Vũ, thuộc tướng thân cận đã theo Lưu Bị từ những năm đầu, giữ Hạ Bì và hành thái thú sự, nghĩa là đảm nhiệm việc của thái thú. Lưu Bị ở Tiểu Bái. Tôn Càn, một người Lưu đã tuyển khi lĩnh Từ Châu, được sai liên hệ Viên Thiệu.
 
@@ -39,7 +41,7 @@ Tào sai Lưu Đại (Công Sơn) và Vương Trung đi đánh nhưng không th�
 
 ## Người khiến Tào mất con lại đem quân về hàng
 
-Trong cùng năm 199, trước khi cuộc tranh chấp với Lưu Bị được giải quyết, Trương Tú đứng trước lựa chọn giữa Viên Thiệu và Tào Tháo.
+Trong khi người từng được Tào giúp đang quay sang chống Tào, một người từng khiến Tào mất con lại đứng trước lựa chọn về phe ông. Đó là Trương Tú. Năm 199, Tú phải cân nhắc giữa hai thế lực Tào Tháo và Viên Thiệu.
 
 Giả Hủ, mưu sĩ đã giúp Tú liên kết với Lưu Biểu ở tập 14, khuyên về với Tào. Giả Hủ truyện ghi ba lý do: Tào có danh nghĩa thiên tử; một lực lượng nhỏ sẽ được coi trọng hơn khi đến với bên yếu hơn; Tào có thể gác tư oán để biểu thị đức độ với thiên hạ. Đây là lập luận được sử chép của người tư vấn, không phải chứng minh trước rằng Tào chắc chắn tha thứ.
 
@@ -55,7 +57,7 @@ Vũ Đế kỷ ghi rõ mốc tháng mười một năm Kiến An thứ tư. Gi�
 
 Quay lại thời Lưu Bị chưa rời Hứa. Tiên chủ truyện ghi Đổng Thừa nói mình nhận mật chiếu trong đai áo của hoàng đế để giết Tào Tháo, và Lưu Bị tham gia âm mưu. Đổng Thừa từng tham gia hộ tống vua về phía đông ở tập 9–10. Ông còn có quan hệ thông gia với Hán Hiến Đế: con gái ông là quý nhân trong cung.
 
-Đây là mặt trái của việc thiên tử có nơi ở mới. Tào Tháo giúp triều đình ổn định hơn, nhưng những người ở trong cung không vì vậy mà mất mọi khả năng chống lại ông.
+Nhớ ngày Tào đón vua về Hứa ở tập 10? Thiên tử có chỗ ở ổn định hơn, nhưng câu hỏi ai thực sự có quyền điều hành triều đình vẫn chưa được giải quyết. Đổng Thừa, người từng góp sức đưa vua về phía đông, giờ xuất hiện trong một âm mưu nhằm vào chính người đang nắm quyền ở Hứa.
 
 Đầu năm 200, sự việc bị lộ. Đổng Thừa, Vương Phục và Chủng Tập bị giết theo Hiến Đế kỷ. Tiên chủ truyện ghi thêm Vương Tử Phục, Ngô Tử Lan và Chủng Tập trong nhóm; nguồn Khởi cư chú được dẫn còn nêu Ngô Thạc. Giữ cách gọi và lớp nguồn của từng danh sách, không tự gộp thành một danh sách tử hình hoàn chỉnh.
 
